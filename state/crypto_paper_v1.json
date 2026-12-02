@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1796227200,
-    "ETHUSDT": 1796227200
+    "BTCUSDT": 1796230800,
+    "ETHUSDT": 1796230800
   },
   "books": {
     "BTCUSDT:ema_pullback": {
