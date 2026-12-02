@@ -2,23 +2,9 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1796117400,
-  "equity": 987.3435666197961,
-  "position": {
-    "side": -1,
-    "entry": 1.4256199598312378,
-    "entry_ts": 1796117400,
-    "entry_rule": "bb20_m15_sma20_touch_h1_ema50_trend_v3",
-    "qty_usd": 987.3435666197961,
-    "stop": 1.4271649188034072,
-    "initial_r": 0.0018649167053237687,
-    "best_close": 1.4253000020980835,
-    "stop_policy": "close_trailing_no_tp_v1",
-    "stop_updates": 1,
-    "green_protected": false,
-    "target": null,
-    "confirm_h1": 1796112000
-  },
+  "watermark_m15": 1796196600,
+  "equity": 985.3726919698253,
+  "position": null,
   "closed": [
     {
       "entry_ts": 1793070900,
@@ -511,8 +497,32 @@
       "exit_type": "TRAIL_STOP",
       "stop_policy": "close_trailing_no_tp_v1",
       "final_stop": 1.4257836422061074
+    },
+    {
+      "entry_ts": 1796117400,
+      "exit_ts": 1796137200,
+      "entry": 1.4256199598312378,
+      "exit": 1.426114923381044,
+      "side": -1,
+      "net_usd": -0.44653,
+      "cost_usd": 0.10385,
+      "exit_type": "TRAIL_STOP",
+      "stop_policy": "close_trailing_no_tp_v1",
+      "final_stop": 1.426114923381044
+    },
+    {
+      "entry_ts": 1796139900,
+      "exit_ts": 1796145300,
+      "entry": 1.4248199462890625,
+      "exit": 1.4268738743164087,
+      "side": -1,
+      "net_usd": -1.52435,
+      "cost_usd": 0.10375,
+      "exit_type": "STOP",
+      "stop_policy": "close_trailing_no_tp_v1",
+      "final_stop": 1.4268738743164087
     }
   ],
-  "last_entry_h1": 1796112000,
-  "last_reason": "Stop móvel desceu"
+  "last_entry_h1": 1796133600,
+  "last_reason": "Aguardando toque e retorno na SMA20 do M15"
 }
