@@ -2,7 +2,7 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1796399100,
+  "watermark_m15": 1796425200,
   "equity": 983.1781302884749,
   "position": null,
   "closed": [
@@ -572,5 +572,5 @@
     }
   ],
   "last_entry_h1": 1796378400,
-  "last_reason": "Aguardando toque e retorno na SMA20 do M15"
+  "last_reason": "Intervalo M15 com lacuna; entrada ignorada"
 }
