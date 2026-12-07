@@ -2,23 +2,9 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1796628600,
-  "equity": 983.1781302884749,
-  "position": {
-    "side": -1,
-    "entry": 1.4221999645233154,
-    "entry_ts": 1796606100,
-    "entry_rule": "bb20_m15_sma20_touch_h1_ema50_trend_v3",
-    "qty_usd": 983.1781302884749,
-    "stop": 1.4247973536278618,
-    "initial_r": 0.002597389104546273,
-    "best_close": 1.4221999645233154,
-    "stop_policy": "close_trailing_no_tp_v1",
-    "stop_updates": 0,
-    "green_protected": false,
-    "target": null,
-    "confirm_h1": 1796601600
-  },
+  "watermark_m15": 1796678100,
+  "equity": 981.5184523374032,
+  "position": null,
   "closed": [
     {
       "entry_ts": 1793070900,
@@ -583,8 +569,32 @@
       "exit_type": "STOP",
       "stop_policy": "close_trailing_no_tp_v1",
       "final_stop": 1.4264837387127443
+    },
+    {
+      "entry_ts": 1796606100,
+      "exit_ts": 1796647500,
+      "entry": 1.4221999645233154,
+      "exit": 1.422097382428826,
+      "side": -1,
+      "net_usd": -0.03278,
+      "cost_usd": 0.1037,
+      "exit_type": "TRAIL_STOP",
+      "stop_policy": "close_trailing_no_tp_v1",
+      "final_stop": 1.422097382428826
+    },
+    {
+      "entry_ts": 1796651100,
+      "exit_ts": 1796658300,
+      "entry": 1.4211599826812744,
+      "exit": 1.4233653478109505,
+      "side": -1,
+      "net_usd": -1.6269,
+      "cost_usd": 0.10361,
+      "exit_type": "STOP",
+      "stop_policy": "close_trailing_no_tp_v1",
+      "final_stop": 1.4233653478109505
     }
   ],
-  "last_entry_h1": 1796601600,
-  "last_reason": "Entrada virtual VENDA"
+  "last_entry_h1": 1796644800,
+  "last_reason": "H1 sem tendência EMA50/EMA200 alinhada"
 }
