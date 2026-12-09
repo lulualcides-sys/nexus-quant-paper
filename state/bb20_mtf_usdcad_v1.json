@@ -2,23 +2,9 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1796788800,
-  "equity": 981.5184523374032,
-  "position": {
-    "side": -1,
-    "entry": 1.4246400594711304,
-    "entry_ts": 1796762700,
-    "entry_rule": "bb20_m15_sma20_touch_h1_ema50_trend_v3",
-    "qty_usd": 981.5184523374032,
-    "stop": 1.4256521906467283,
-    "initial_r": 0.0019121613117063037,
-    "best_close": 1.423740029335022,
-    "stop_policy": "close_trailing_no_tp_v1",
-    "stop_updates": 4,
-    "green_protected": false,
-    "target": null,
-    "confirm_h1": 1796756400
-  },
+  "watermark_m15": 1796839200,
+  "equity": 980.7183601407445,
+  "position": null,
   "closed": [
     {
       "entry_ts": 1793070900,
@@ -607,8 +593,20 @@
       "exit_type": "STOP",
       "stop_policy": "close_trailing_no_tp_v1",
       "final_stop": 1.4233653478109505
+    },
+    {
+      "entry_ts": 1796762700,
+      "exit_ts": 1796799600,
+      "entry": 1.4246400594711304,
+      "exit": 1.4256521906467283,
+      "side": -1,
+      "net_usd": -0.80009,
+      "cost_usd": 0.10327,
+      "exit_type": "TRAIL_STOP",
+      "stop_policy": "close_trailing_no_tp_v1",
+      "final_stop": 1.4256521906467283
     }
   ],
   "last_entry_h1": 1796756400,
-  "last_reason": "Stop móvel desceu"
+  "last_reason": "H1 sem tendência EMA50/EMA200 alinhada"
 }
