@@ -1,4 +1,8 @@
-"""Regression: the Nexus Quant monitor must never send intraday Telegram alerts."""
+"""Regression: sem mudança de posição o monitor fica em silêncio e o resumo diário sai uma vez.
+
+Desde 16/12/2026 entradas/saídas do ouro e do BB20 voltam a avisar (ver test_runner_entry_alerts);
+estes testes garantem que varreduras SEM entrada/saída novas continuam silenciosas.
+"""
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
