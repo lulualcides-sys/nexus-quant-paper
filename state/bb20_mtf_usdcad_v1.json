@@ -2,8 +2,8 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1797476400,
-  "equity": 987.666125915481,
+  "watermark_m15": 1797500700,
+  "equity": 986.6644660446148,
   "position": null,
   "closed": [
     {
@@ -725,8 +725,20 @@
       "exit_type": "TRAIL_STOP",
       "stop_policy": "close_trailing_no_tp_v1",
       "final_stop": 1.4466360300116317
+    },
+    {
+      "entry_ts": 1797487200,
+      "exit_ts": 1797498000,
+      "entry": 1.4465999603271484,
+      "exit": 1.4452841986230949,
+      "side": 1,
+      "net_usd": -1.00166,
+      "cost_usd": 0.10251,
+      "exit_type": "TRAIL_STOP",
+      "stop_policy": "close_trailing_no_tp_v1",
+      "final_stop": 1.4452841986230949
     }
   ],
-  "last_entry_h1": 1797426000,
+  "last_entry_h1": 1797480000,
   "last_reason": "Aguardando toque e retorno na SMA20 do M15"
 }
