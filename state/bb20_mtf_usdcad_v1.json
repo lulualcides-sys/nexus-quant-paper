@@ -2,7 +2,7 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1797500700,
+  "watermark_m15": 1797524100,
   "equity": 986.6644660446148,
   "position": null,
   "closed": [
@@ -740,5 +740,5 @@
     }
   ],
   "last_entry_h1": 1797480000,
-  "last_reason": "Aguardando toque e retorno na SMA20 do M15"
+  "last_reason": "H1 sem tendência EMA50/EMA200 alinhada"
 }
