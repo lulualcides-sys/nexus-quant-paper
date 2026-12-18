@@ -2,23 +2,9 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1797539400,
-  "equity": 986.6644660446148,
-  "position": {
-    "side": 1,
-    "entry": 1.4451299905776978,
-    "entry_ts": 1797528600,
-    "entry_rule": "bb20_m15_sma20_touch_h1_ema50_trend_v3",
-    "qty_usd": 986.6644660446148,
-    "stop": 1.4430154513654143,
-    "initial_r": 0.0022745180788606703,
-    "best_close": 1.445289969444275,
-    "stop_policy": "close_trailing_no_tp_v1",
-    "stop_updates": 2,
-    "green_protected": false,
-    "target": null,
-    "confirm_h1": 1797523200
-  },
+  "watermark_m15": 1797552000,
+  "equity": 985.1160831977016,
+  "position": null,
   "closed": [
     {
       "entry_ts": 1793070900,
@@ -751,8 +737,20 @@
       "exit_type": "TRAIL_STOP",
       "stop_policy": "close_trailing_no_tp_v1",
       "final_stop": 1.4452841986230949
+    },
+    {
+      "entry_ts": 1797528600,
+      "exit_ts": 1797542100,
+      "entry": 1.4451299905776978,
+      "exit": 1.4430154513654143,
+      "side": 1,
+      "net_usd": -1.54838,
+      "cost_usd": 0.10256,
+      "exit_type": "TRAIL_STOP",
+      "stop_policy": "close_trailing_no_tp_v1",
+      "final_stop": 1.4430154513654143
     }
   ],
   "last_entry_h1": 1797523200,
-  "last_reason": "Stop móvel subiu"
+  "last_reason": "Intervalo M15 com lacuna; entrada ignorada"
 }
