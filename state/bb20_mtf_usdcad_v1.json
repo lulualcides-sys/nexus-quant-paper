@@ -2,8 +2,8 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1797595200,
-  "equity": 985.1160831977016,
+  "watermark_m15": 1797615000,
+  "equity": 984.1602514681747,
   "position": null,
   "closed": [
     {
@@ -749,8 +749,20 @@
       "exit_type": "TRAIL_STOP",
       "stop_policy": "close_trailing_no_tp_v1",
       "final_stop": 1.4430154513654143
+    },
+    {
+      "entry_ts": 1797602400,
+      "exit_ts": 1797606000,
+      "entry": 1.4441499710083008,
+      "exit": 1.4428999638502564,
+      "side": 1,
+      "net_usd": -0.95583,
+      "cost_usd": 0.10241,
+      "exit_type": "TRAIL_STOP",
+      "stop_policy": "close_trailing_no_tp_v1",
+      "final_stop": 1.4428999638502564
     }
   ],
-  "last_entry_h1": 1797523200,
+  "last_entry_h1": 1797595200,
   "last_reason": "H1 sem tendência EMA50/EMA200 alinhada"
 }
