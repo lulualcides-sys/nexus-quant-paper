@@ -2,7 +2,7 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1797629400,
+  "watermark_m15": 1797634800,
   "equity": 984.1602514681747,
   "position": null,
   "closed": [
@@ -764,5 +764,5 @@
     }
   ],
   "last_entry_h1": 1797595200,
-  "last_reason": "H1 sem tendência EMA50/EMA200 alinhada"
+  "last_reason": "Intervalo M15 com lacuna; entrada ignorada"
 }
