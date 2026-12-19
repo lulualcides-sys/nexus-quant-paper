@@ -58,6 +58,17 @@ def parse_yahoo(data, now):
         raise ValueError(f"Histórico insuficiente: {len(out)} candles")
     return out
 
+def drop_off_grid(bars, interval=3600):
+    """Descarta candles fora da grade (ex.: :30 em pregão reduzido, 27/11/2026).
+
+    Não reamostra nem inventa dados; apenas remove e conta, para que 4 candles
+    quebrados não derrubem o lote inteiro (e os 10 robôs de ouro) por meses.
+    """
+    kept=[b for b in bars if b["time"] % interval == 0]
+    if len(kept)!=len(bars):
+        print(f"Yahoo: {len(bars)-len(kept)} candle(s) fora da grade descartado(s).")
+    return kept
+
 def get_bars(asset, now=None):
     """Indicative Yahoo OHLC, two host mirrors, fail-closed on stale/invalid data.
 
@@ -73,7 +84,7 @@ def get_bars(asset, now=None):
             request = urllib.request.Request(
                 url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
             with urllib.request.urlopen(request, timeout=20) as response:
-                bars = parse_yahoo(json.load(response), now)
+                bars = drop_off_grid(parse_yahoo(json.load(response), now))
             validate_bars(bars, now=now, interval=3600, min_bars=245,
                           max_age=12 * 3600, continuous=False)
             return bars

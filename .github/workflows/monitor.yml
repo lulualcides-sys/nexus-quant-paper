@@ -1,5 +1,5 @@
 name: Nexus Quant | 26 paper bots / Five markets
-# Controlled one-off post-merge PAPER scan; no Telegram entry/exit alerts.
+# Controlled PAPER scan. Telegram: resumo diário + alertas de entrada/saída virtuais do ouro e do BB20 (não dos 15 H1).
 on:
   pull_request:
     branches: [main]
