@@ -4,16 +4,36 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1797768000,
-    "ETHUSDT": 1797768000
+    "BTCUSDT": 1797786000,
+    "ETHUSDT": 1797786000
   },
   "books": {
     "BTCUSDT:ema_pullback": {
-      "equity": 1000.0,
-      "position": null,
-      "closed": [],
-      "entries": 0,
-      "last_reason": "Sem recuperação da EMA20"
+      "equity": 993.9012723748483,
+      "position": {
+        "entry": 46779.99831,
+        "start": 1797786000,
+        "qty": 0.007178986758522643,
+        "stop": 46087.768817310855,
+        "initial_r": 692.2294926891482,
+        "best_close": 46779.99831,
+        "held": 1,
+        "slip_cost": 0.1678325779266379
+      },
+      "closed": [
+        {
+          "entry_ts": 1797775200,
+          "exit_ts": 1797775200,
+          "entry": 47106.5415,
+          "exit": 46551.071505,
+          "qty": 0.00939527,
+          "cost_usdt": 1.3199,
+          "net_usd": -6.0987,
+          "exit_type": "STOP"
+        }
+      ],
+      "entries": 2,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "BTCUSDT:channel20": {
       "equity": 1000.0,
@@ -23,20 +43,22 @@
       "last_reason": "Sem rompimento do canal de 20 candles"
     },
     "ETHUSDT:ema_pullback": {
-      "equity": 1000.0,
-      "position": {
-        "entry": 1550.1246749999998,
-        "start": 1797714000,
-        "qty": 0.22597752047993125,
-        "stop": 1527.9985803805837,
-        "initial_r": 22.126094619416108,
-        "best_close": 1564.01,
-        "held": 16,
-        "slip_cost": 0.17505913567776551
-      },
-      "closed": [],
+      "equity": 994.1319393204371,
+      "position": null,
+      "closed": [
+        {
+          "entry_ts": 1797714000,
+          "exit_ts": 1797775200,
+          "entry": 1550.124675,
+          "exit": 1527.234581,
+          "qty": 0.22597752,
+          "cost_usdt": 1.0431,
+          "net_usd": -5.8681,
+          "exit_type": "STOP"
+        }
+      ],
       "entries": 1,
-      "last_reason": "Entrada virtual COMPRA (sem ordem)"
+      "last_reason": "Sem recuperação da EMA20"
     },
     "ETHUSDT:channel20": {
       "equity": 1002.4111232399086,
