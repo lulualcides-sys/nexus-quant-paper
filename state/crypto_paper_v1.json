@@ -4,22 +4,13 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1797786000,
-    "ETHUSDT": 1797786000
+    "BTCUSDT": 1797800400,
+    "ETHUSDT": 1797800400
   },
   "books": {
     "BTCUSDT:ema_pullback": {
-      "equity": 993.9012723748483,
-      "position": {
-        "entry": 46779.99831,
-        "start": 1797786000,
-        "qty": 0.007178986758522643,
-        "stop": 46087.768817310855,
-        "initial_r": 692.2294926891482,
-        "best_close": 46779.99831,
-        "held": 1,
-        "slip_cost": 0.1678325779266379
-      },
+      "equity": 990.3328561872395,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1797775200,
@@ -30,10 +21,20 @@
           "cost_usdt": 1.3199,
           "net_usd": -6.0987,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1797786000,
+          "exit_ts": 1797800400,
+          "entry": 46779.99831,
+          "exit": 46376.090355,
+          "qty": 0.00717899,
+          "cost_usdt": 1.0031,
+          "net_usd": -3.5684,
+          "exit_type": "TIME/TREND"
         }
       ],
       "entries": 2,
-      "last_reason": "Entrada virtual COMPRA (sem ordem)"
+      "last_reason": "Saida virtual TIME/TREND"
     },
     "BTCUSDT:channel20": {
       "equity": 1000.0,
@@ -44,7 +45,16 @@
     },
     "ETHUSDT:ema_pullback": {
       "equity": 994.1319393204371,
-      "position": null,
+      "position": {
+        "entry": 1548.924075,
+        "start": 1797789600,
+        "qty": 0.19977058837210027,
+        "stop": 1524.0422356005802,
+        "initial_r": 24.881839399419732,
+        "best_close": 1555.23,
+        "held": 4,
+        "slip_cost": 0.15463741819409588
+      },
       "closed": [
         {
           "entry_ts": 1797714000,
@@ -57,8 +67,8 @@
           "exit_type": "STOP"
         }
       ],
-      "entries": 1,
-      "last_reason": "Sem recuperação da EMA20"
+      "entries": 2,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "ETHUSDT:channel20": {
       "equity": 1002.4111232399086,
