@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1797724800,
-    "ETHUSDT": 1797724800
+    "BTCUSDT": 1797742800,
+    "ETHUSDT": 1797742800
   },
   "books": {
     "BTCUSDT:ema_pullback": {
@@ -13,14 +13,14 @@
       "position": null,
       "closed": [],
       "entries": 0,
-      "last_reason": "Tendência H1 sem alta: EMA50 <= EMA200"
+      "last_reason": "Fechamento H1 abaixo da EMA50"
     },
     "BTCUSDT:channel20": {
       "equity": 1000.0,
       "position": null,
       "closed": [],
       "entries": 0,
-      "last_reason": "Tendência H1 sem alta: EMA50 <= EMA200"
+      "last_reason": "Fechamento H1 abaixo da EMA50"
     },
     "ETHUSDT:ema_pullback": {
       "equity": 1000.0,
@@ -31,7 +31,7 @@
         "stop": 1527.9985803805837,
         "initial_r": 22.126094619416108,
         "best_close": 1564.01,
-        "held": 4,
+        "held": 9,
         "slip_cost": 0.17505913567776551
       },
       "closed": [],
