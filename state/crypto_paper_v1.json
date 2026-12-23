@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1797973200,
-    "ETHUSDT": 1797973200
+    "BTCUSDT": 1797987600,
+    "ETHUSDT": 1797987600
   },
   "books": {
     "BTCUSDT:ema_pullback": {
@@ -72,17 +72,8 @@
       "last_reason": "Sem toque/retorno à EMA20"
     },
     "ETHUSDT:channel20": {
-      "equity": 1002.4111232399086,
-      "position": {
-        "entry": 1526.2627499999999,
-        "start": 1797973200,
-        "qty": 0.16246964715243462,
-        "stop": 1495.4135686049233,
-        "initial_r": 30.849181395076585,
-        "best_close": 1550.32,
-        "held": 1,
-        "slip_cost": 0.12392372336549823
-      },
+      "equity": 1000.4200687184782,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1797631200,
@@ -93,10 +84,20 @@
           "cost_usdt": 0.6469,
           "net_usd": 2.4111,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1797973200,
+          "exit_ts": 1797987600,
+          "entry": 1526.26275,
+          "exit": 1517.051132,
+          "qty": 0.16246965,
+          "cost_usdt": 0.7417,
+          "net_usd": -1.9911,
+          "exit_type": "STOP"
         }
       ],
       "entries": 2,
-      "last_reason": "Entrada virtual COMPRA (sem ordem)"
+      "last_reason": "Saida virtual STOP"
     }
   },
   "unavailable": []
