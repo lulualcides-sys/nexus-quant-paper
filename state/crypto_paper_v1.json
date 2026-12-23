@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1797987600,
-    "ETHUSDT": 1797987600
+    "BTCUSDT": 1797991200,
+    "ETHUSDT": 1797991200
   },
   "books": {
     "BTCUSDT:ema_pullback": {
@@ -97,7 +97,7 @@
         }
       ],
       "entries": 2,
-      "last_reason": "Saida virtual STOP"
+      "last_reason": "Sem rompimento do canal de 20 candles"
     }
   },
   "unavailable": []
