@@ -1,21 +1,12 @@
 {
   "schema": 1,
   "market": "XAUUSD",
-  "h4_watermark": 1795651200,
+  "h4_watermark": 1798041600,
   "paper_only": true,
   "books": {
     "rsi_trend": {
-      "equity": 5089.099771567639,
-      "position": {
-        "side": -1,
-        "entry": 3568.60009765625,
-        "start": 1795536000,
-        "i": 329,
-        "held_bars": 7,
-        "qty": 0.36429999715325545,
-        "stop": 3673.371573321951,
-        "target": 3385.250015241273
-      },
+      "equity": 5033.088322332737,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793260800,
@@ -46,6 +37,17 @@
           "net_usd": 64.62053,
           "cost_usd": 1.32576,
           "exit_type": "TARGET"
+        },
+        {
+          "entry_ts": 1795536000,
+          "exit_ts": 1795996800,
+          "side": -1,
+          "entry": 3568.600098,
+          "exit": 3719.800049,
+          "net_usd": -56.01145,
+          "cost_usd": 0.92931,
+          "exit_type": "STOP",
+          "reconciled_from_feed_gap": true
         }
       ]
     },
