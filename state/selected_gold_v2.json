@@ -5,18 +5,8 @@
   "paper_only": true,
   "books": {
     "rsi_trend": {
-      "equity": 4955.928814964102,
-      "position": {
-        "side": -1,
-        "entry": 3757.5,
-        "start": 1796918400,
-        "i": 1189,
-        "held_bars": 47,
-        "qty": 0.34339125673830606,
-        "stop": 3865.7423194617245,
-        "target": 3568.0759409419825,
-        "recalculated": true
-      },
+      "equity": 5036.345458823649,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793260800,
@@ -50,22 +40,22 @@
         },
         {
           "entry_ts": 1795536000,
-          "exit_ts": 1795996800,
+          "exit_ts": 1795795200,
           "side": -1,
           "entry": 3568.600098,
-          "exit": 3719.800049,
-          "net_usd": -56.01145,
-          "cost_usd": 0.92931,
+          "exit": 3674.600098,
+          "net_usd": -39.53934,
+          "cost_usd": 0.92354,
           "exit_type": "STOP"
         },
         {
-          "entry_ts": 1796184000,
-          "exit_ts": 1796270400,
+          "entry_ts": 1796140800,
+          "exit_ts": 1796284800,
           "side": -1,
-          "entry": 3611.899902,
-          "exit": 3706.480331,
-          "net_usd": -38.77046,
-          "cost_usd": 1.0223,
+          "entry": 3630.300049,
+          "exit": 3717.665643,
+          "net_usd": -38.98654,
+          "cost_usd": 1.11483,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -74,10 +64,21 @@
           "exit_ts": 1796385600,
           "side": -1,
           "entry": 3654.100098,
-          "exit": 3758.406699,
-          "net_usd": -38.38905,
-          "cost_usd": 0.93166,
+          "exit": 3751.360659,
+          "net_usd": -38.58076,
+          "cost_usd": 1.00146,
           "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796889600,
+          "exit_ts": 1797926400,
+          "side": -1,
+          "entry": 3788.5,
+          "exit": 3601.998012,
+          "net_usd": 64.35233,
+          "cost_usd": 0.90508,
+          "exit_type": "TARGET",
           "recalculated": true
         }
       ]
@@ -86,13 +87,13 @@
       "equity": 5050.104481317034,
       "position": {
         "side": -1,
-        "entry": 3687.5,
-        "start": 1796947200,
-        "i": 1190,
-        "held_bars": 46,
-        "qty": 0.3425915125386268,
-        "stop": 3798.0566898876614,
-        "target": 3494.025792696593,
+        "entry": 3721.0,
+        "start": 1796932800,
+        "i": 1481,
+        "held_bars": 58,
+        "qty": 0.3209494085933099,
+        "stop": 3839.011694665161,
+        "target": 3514.479534335968,
         "recalculated": true
       },
       "closed": [
@@ -139,18 +140,8 @@
       ]
     },
     "pullback20": {
-      "equity": 5050.493801251973,
-      "position": {
-        "side": -1,
-        "entry": 3757.5,
-        "start": 1796918400,
-        "i": 1189,
-        "held_bars": 47,
-        "qty": 0.3499435682619873,
-        "stop": 3865.7423194617245,
-        "target": 3568.0759409419825,
-        "recalculated": true
-      },
+      "equity": 5115.627025569257,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793246400,
@@ -177,9 +168,9 @@
           "exit_ts": 1796284800,
           "side": -1,
           "entry": 3630.300049,
-          "exit": 3732.840843,
-          "net_usd": -39.43467,
-          "cost_usd": 0.96679,
+          "exit": 3717.665643,
+          "net_usd": -39.60026,
+          "cost_usd": 1.13238,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -188,16 +179,27 @@
           "exit_ts": 1796385600,
           "side": -1,
           "entry": 3654.100098,
-          "exit": 3758.406699,
-          "net_usd": -39.12156,
-          "cost_usd": 0.94944,
+          "exit": 3751.360659,
+          "net_usd": -39.18809,
+          "cost_usd": 1.01722,
           "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796889600,
+          "exit_ts": 1797926400,
+          "side": -1,
+          "entry": 3788.5,
+          "exit": 3601.998012,
+          "net_usd": 65.36535,
+          "cost_usd": 0.91933,
+          "exit_type": "TARGET",
           "recalculated": true
         }
       ]
     },
     "momentum100": {
-      "equity": 5195.199765721877,
+      "equity": 5195.175585021533,
       "position": null,
       "closed": [
         {
@@ -221,29 +223,29 @@
           "exit_type": "TARGET"
         },
         {
-          "entry_ts": 1796313600,
-          "exit_ts": 1797926400,
+          "entry_ts": 1796644800,
+          "exit_ts": 1797912000,
           "side": -1,
-          "entry": 3774.699951,
-          "exit": 3598.246331,
-          "net_usd": 66.33193,
-          "cost_usd": 0.98446,
+          "entry": 3786.699951,
+          "exit": 3613.832166,
+          "net_usd": 66.30775,
+          "cost_usd": 1.00864,
           "exit_type": "TARGET",
           "recalculated": true
         }
       ]
     },
     "channel55": {
-      "equity": 5050.472856354609,
+      "equity": 5011.138116979137,
       "position": {
         "side": -1,
-        "entry": 3628.699951171875,
-        "start": 1797912000,
-        "i": 1226,
-        "held_bars": 10,
-        "qty": 0.6658384437769747,
-        "stop": 3685.588445335404,
-        "target": 3529.1450863856994,
+        "entry": 3612.10009765625,
+        "start": 1797926400,
+        "i": 1528,
+        "held_bars": 11,
+        "qty": 0.7495108600192054,
+        "stop": 3662.244182128062,
+        "target": 3524.3479498305787,
         "recalculated": true
       },
       "closed": [
@@ -286,6 +288,17 @@
           "net_usd": -39.01463,
           "cost_usd": 0.84348,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1797436800,
+          "exit_ts": 1797480000,
+          "side": -1,
+          "entry": 3637.699951,
+          "exit": 3704.545318,
+          "net_usd": -39.33474,
+          "cost_usd": 1.45619,
+          "exit_type": "STOP",
+          "recalculated": true
         }
       ]
     }

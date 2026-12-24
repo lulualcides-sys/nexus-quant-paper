@@ -6,15 +6,15 @@
   "strategy": "momentum60_lab",
   "source": "Yahoo GC=F proxy, no FBS fills",
   "h4_watermark": 1798070400,
-  "equity": 5082.403335244207,
+  "equity": 5089.917477817209,
   "position": {
     "side": -1,
-    "entry": 3660.60009765625,
-    "start": 1797854400,
-    "qty": 0.6405630564083619,
-    "stop": 3720.107158878387,
-    "target": 3556.46274051751,
-    "held_bars": 13,
+    "entry": 3666.5,
+    "start": 1797595200,
+    "qty": 0.6201302039715415,
+    "stop": 3728.05865468114,
+    "target": 3558.772354308005,
+    "held_bars": 23,
     "recalculated": true
   },
   "entries": [
@@ -33,16 +33,16 @@
       "source": "next H4 open, virtual only"
     },
     {
-      "entry_ts": 1796356800,
-      "entry": 3713.60009765625,
+      "entry_ts": 1796011200,
+      "entry": 3690.699951171875,
       "side": -1,
       "risk_fraction": 0.0075,
       "source": "next H4 open, virtual only",
       "recalculated": true
     },
     {
-      "entry_ts": 1797854400,
-      "entry": 3660.60009765625,
+      "entry_ts": 1797595200,
+      "entry": 3666.5,
       "side": -1,
       "risk_fraction": 0.0075,
       "source": "next H4 open, virtual only",
@@ -71,13 +71,13 @@
       "exit_type": "TARGET"
     },
     {
-      "entry_ts": 1796356800,
-      "exit_ts": 1796601600,
+      "entry_ts": 1796011200,
+      "exit_ts": 1796299200,
       "side": -1,
-      "entry": 3713.60009765625,
-      "exit": 3834.89990234375,
-      "net_usd": -46.90803,
-      "cost_usd": 0.9999,
+      "entry": 3690.699951171875,
+      "exit": 3799.845621346358,
+      "net_usd": -39.39388,
+      "cost_usd": 0.92405,
       "exit_type": "STOP",
       "recalculated": true
     }

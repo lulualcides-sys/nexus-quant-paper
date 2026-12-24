@@ -19,7 +19,7 @@
     "stop": 3529.39990234375,
     "target": 3692.89990234375,
     "qty": 0.455114217924281,
-    "held_bars": 6,
+    "held_bars": 8,
     "recalculated": true
   },
   "entries": [
@@ -63,11 +63,6 @@
     {
       "time": 1795435200,
       "signal_ts": 1795190400,
-      "reason": "EXPIRED"
-    },
-    {
-      "time": 1796976000,
-      "signal_ts": 1796904000,
       "reason": "EXPIRED"
     }
   ],
