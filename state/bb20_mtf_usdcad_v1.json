@@ -2,23 +2,9 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1798110900,
-  "equity": 981.848399670118,
-  "position": {
-    "side": -1,
-    "entry": 1.436710000038147,
-    "entry_ts": 1798061400,
-    "entry_rule": "bb20_m15_sma20_touch_h1_ema50_trend_v3",
-    "qty_usd": 981.848399670118,
-    "stop": 1.436752103423156,
-    "initial_r": 0.0019520746221917277,
-    "best_close": 1.4348000288009644,
-    "stop_policy": "close_trailing_no_tp_v1",
-    "stop_updates": 8,
-    "green_protected": false,
-    "target": null,
-    "confirm_h1": 1798056000
-  },
+  "watermark_m15": 1798128000,
+  "equity": 981.7171199589606,
+  "position": null,
   "closed": [
     {
       "entry_ts": 1793070900,
@@ -799,8 +785,20 @@
       "exit_type": "TRAIL_STOP",
       "stop_policy": "close_trailing_no_tp_v1",
       "final_stop": 1.437754817624786
+    },
+    {
+      "entry_ts": 1798061400,
+      "exit_ts": 1798113600,
+      "entry": 1.436710000038147,
+      "exit": 1.436752103423156,
+      "side": -1,
+      "net_usd": -0.13128,
+      "cost_usd": 0.10251,
+      "exit_type": "TRAIL_STOP",
+      "stop_policy": "close_trailing_no_tp_v1",
+      "final_stop": 1.436752103423156
     }
   ],
   "last_entry_h1": 1798056000,
-  "last_reason": "Stop móvel desceu"
+  "last_reason": "Aguardando toque e retorno na SMA20 do M15"
 }

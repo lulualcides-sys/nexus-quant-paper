@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "market": "XAUUSD",
-  "h4_watermark": 1798084800,
+  "h4_watermark": 1798099200,
   "paper_only": true,
   "books": {
     "rsi_trend": {
@@ -11,7 +11,7 @@
         "entry": 3735.365,
         "start": 1796918400,
         "i": 856,
-        "held_bars": 60,
+        "held_bars": 61,
         "qty": 0.3316016386523253,
         "stop": 3847.826972049631,
         "target": 3538.556548913145,
@@ -89,7 +89,7 @@
         "entry": 3698.965,
         "start": 1796932800,
         "i": 857,
-        "held_bars": 59,
+        "held_bars": 60,
         "qty": 0.3335064303857562,
         "stop": 3812.5333757763474,
         "target": 3500.2203423913925,
