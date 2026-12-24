@@ -1,12 +1,22 @@
 {
   "schema": 1,
   "market": "XAUUSD",
-  "h4_watermark": 1798070400,
+  "h4_watermark": 1798084800,
   "paper_only": true,
   "books": {
     "rsi_trend": {
-      "equity": 5036.345458823649,
-      "position": null,
+      "equity": 4972.343229030636,
+      "position": {
+        "side": -1,
+        "entry": 3735.365,
+        "start": 1796918400,
+        "i": 856,
+        "held_bars": 60,
+        "qty": 0.3316016386523253,
+        "stop": 3847.826972049631,
+        "target": 3538.556548913145,
+        "recalculated": true
+      },
       "closed": [
         {
           "entry_ts": 1793260800,
@@ -40,22 +50,22 @@
         },
         {
           "entry_ts": 1795536000,
-          "exit_ts": 1795795200,
+          "exit_ts": 1795766400,
           "side": -1,
-          "entry": 3568.600098,
-          "exit": 3674.600098,
-          "net_usd": -39.53934,
-          "cost_usd": 0.92354,
+          "entry": 3568.835,
+          "exit": 3673.606476,
+          "net_usd": -39.0917,
+          "cost_usd": 0.92345,
           "exit_type": "STOP"
         },
         {
           "entry_ts": 1796140800,
-          "exit_ts": 1796284800,
+          "exit_ts": 1796270400,
           "side": -1,
-          "entry": 3630.300049,
-          "exit": 3717.665643,
-          "net_usd": -38.98654,
-          "cost_usd": 1.11483,
+          "entry": 3605.123,
+          "exit": 3686.038014,
+          "net_usd": -39.06957,
+          "cost_usd": 1.19451,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -63,22 +73,11 @@
           "entry_ts": 1796371200,
           "exit_ts": 1796385600,
           "side": -1,
-          "entry": 3654.100098,
-          "exit": 3751.360659,
-          "net_usd": -38.58076,
-          "cost_usd": 1.00146,
+          "entry": 3630.685,
+          "exit": 3726.190772,
+          "net_usd": -38.59528,
+          "cost_usd": 1.01324,
           "exit_type": "STOP",
-          "recalculated": true
-        },
-        {
-          "entry_ts": 1796889600,
-          "exit_ts": 1797926400,
-          "side": -1,
-          "entry": 3788.5,
-          "exit": 3601.998012,
-          "net_usd": 64.35233,
-          "cost_usd": 0.90508,
-          "exit_type": "TARGET",
           "recalculated": true
         }
       ]
@@ -87,13 +86,13 @@
       "equity": 5050.104481317034,
       "position": {
         "side": -1,
-        "entry": 3721.0,
+        "entry": 3698.965,
         "start": 1796932800,
-        "i": 1481,
-        "held_bars": 58,
-        "qty": 0.3209494085933099,
-        "stop": 3839.011694665161,
-        "target": 3514.479534335968,
+        "i": 857,
+        "held_bars": 59,
+        "qty": 0.3335064303857562,
+        "stop": 3812.5333757763474,
+        "target": 3500.2203423913925,
         "recalculated": true
       },
       "closed": [
@@ -140,7 +139,7 @@
       ]
     },
     "pullback20": {
-      "equity": 5115.627025569257,
+      "equity": 5115.333001672936,
       "position": null,
       "closed": [
         {
@@ -164,13 +163,13 @@
           "exit_type": "TARGET"
         },
         {
-          "entry_ts": 1796140800,
+          "entry_ts": 1796083200,
           "exit_ts": 1796284800,
           "side": -1,
-          "entry": 3630.300049,
-          "exit": 3717.665643,
-          "net_usd": -39.60026,
-          "cost_usd": 1.13238,
+          "entry": 3619.785,
+          "exit": 3690.561295,
+          "net_usd": -39.85852,
+          "cost_usd": 1.39065,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -178,10 +177,10 @@
           "entry_ts": 1796371200,
           "exit_ts": 1796385600,
           "side": -1,
-          "entry": 3654.100098,
-          "exit": 3751.360659,
-          "net_usd": -39.18809,
-          "cost_usd": 1.01722,
+          "entry": 3630.685,
+          "exit": 3726.190772,
+          "net_usd": -39.198,
+          "cost_usd": 1.02906,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -189,17 +188,17 @@
           "entry_ts": 1796889600,
           "exit_ts": 1797926400,
           "side": -1,
-          "entry": 3788.5,
-          "exit": 3601.998012,
-          "net_usd": 65.36535,
-          "cost_usd": 0.91933,
+          "entry": 3765.905,
+          "exit": 3584.816411,
+          "net_usd": 65.3395,
+          "cost_usd": 0.94167,
           "exit_type": "TARGET",
           "recalculated": true
         }
       ]
     },
     "momentum100": {
-      "equity": 5195.175585021533,
+      "equity": 5128.867838261718,
       "position": null,
       "closed": [
         {
@@ -221,33 +220,12 @@
           "net_usd": 64.94563,
           "cost_usd": 1.51835,
           "exit_type": "TARGET"
-        },
-        {
-          "entry_ts": 1796644800,
-          "exit_ts": 1797912000,
-          "side": -1,
-          "entry": 3786.699951,
-          "exit": 3613.832166,
-          "net_usd": 66.30775,
-          "cost_usd": 1.00864,
-          "exit_type": "TARGET",
-          "recalculated": true
         }
       ]
     },
     "channel55": {
-      "equity": 5011.138116979137,
-      "position": {
-        "side": -1,
-        "entry": 3612.10009765625,
-        "start": 1797926400,
-        "i": 1528,
-        "held_bars": 11,
-        "qty": 0.7495108600192054,
-        "stop": 3662.244182128062,
-        "target": 3524.3479498305787,
-        "recalculated": true
-      },
+      "equity": 4971.627835230165,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793347200,
@@ -291,12 +269,23 @@
         },
         {
           "entry_ts": 1797436800,
-          "exit_ts": 1797480000,
+          "exit_ts": 1797465600,
           "side": -1,
-          "entry": 3637.699951,
-          "exit": 3704.545318,
-          "net_usd": -39.33474,
-          "cost_usd": 1.45619,
+          "entry": 3618.41,
+          "exit": 3683.964909,
+          "net_usd": -39.35534,
+          "cost_usd": 1.4768,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797926400,
+          "exit_ts": 1798084800,
+          "side": -1,
+          "entry": 3595.945,
+          "exit": 3645.916603,
+          "net_usd": -39.48968,
+          "cost_usd": 1.9063,
           "exit_type": "STOP",
           "recalculated": true
         }

@@ -6,7 +6,7 @@
   "watermarks": {
     "EURUSD": 1795690800,
     "USDJPY": 1795690800,
-    "XAUUSD": 1798084800,
+    "XAUUSD": 1798102800,
     "US500": 1795665600,
     "XTIUSD": 1795665600
   },
@@ -1792,7 +1792,7 @@
       "last_exit_ts": 1795622400
     },
     "XAUUSD:ema20_retest": {
-      "equity": 988.6529504745906,
+      "equity": 985.0071909978398,
       "position": null,
       "closed": [
         {
@@ -1946,13 +1946,46 @@
           "exit_type": "STOP"
         },
         {
-          "entry_ts": 1796050800,
-          "exit_ts": 1796083200,
+          "entry_ts": 1795690800,
+          "exit_ts": 1795741200,
+          "side": -1,
+          "entry": 3555.575,
+          "exit": 3588.9917718,
+          "net_usd": -2.69398,
+          "cost_usd": 0.18756,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1795798800,
+          "exit_ts": 1796004000,
           "side": 1,
-          "entry": 3679.8999023,
-          "exit": 3643.1311638,
-          "net_usd": -2.68114,
-          "cost_usd": 0.17472,
+          "entry": 3634.288,
+          "exit": 3658.8010463,
+          "net_usd": 1.92108,
+          "cost_usd": 0.2233,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796036400,
+          "exit_ts": 1796043600,
+          "side": 1,
+          "entry": 3662.09,
+          "exit": 3634.8863446,
+          "net_usd": -2.73962,
+          "cost_usd": 0.23513,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796050800,
+          "exit_ts": 1796079600,
+          "side": 1,
+          "entry": 3653.77,
+          "exit": 3619.8090615,
+          "net_usd": -2.68487,
+          "cost_usd": 0.18723,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -1960,10 +1993,10 @@
           "entry_ts": 1796097600,
           "exit_ts": 1796137200,
           "side": 1,
-          "entry": 3667.0,
-          "exit": 3632.3338583,
-          "net_usd": -2.68394,
-          "cost_usd": 0.18422,
+          "entry": 3640.375,
+          "exit": 3606.4290588,
+          "net_usd": -2.67705,
+          "cost_usd": 0.18612,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -1971,10 +2004,10 @@
           "entry_ts": 1796263200,
           "exit_ts": 1796338800,
           "side": 1,
-          "entry": 3687.3999023,
-          "exit": 3754.2929482,
-          "net_usd": 6.29112,
-          "cost_usd": 0.25488,
+          "entry": 3662.485,
+          "exit": 3728.4120416,
+          "net_usd": 6.29793,
+          "cost_usd": 0.25721,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -1982,10 +2015,10 @@
           "entry_ts": 1796392800,
           "exit_ts": 1796605200,
           "side": 1,
-          "entry": 3732.1999512,
-          "exit": 3790.4214208,
-          "net_usd": 3.51169,
-          "cost_usd": 0.16633,
+          "entry": 3708.009,
+          "exit": 3774.5500506,
+          "net_usd": 4.08855,
+          "cost_usd": 0.16751,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -1993,10 +2026,10 @@
           "entry_ts": 1796655600,
           "exit_ts": 1796662800,
           "side": 1,
-          "entry": 3808.8000488,
-          "exit": 3774.8305371,
-          "net_usd": -2.71423,
-          "cost_usd": 0.19671,
+          "entry": 3783.155,
+          "exit": 3750.6530165,
+          "net_usd": -2.71385,
+          "cost_usd": 0.20365,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2004,32 +2037,21 @@
           "entry_ts": 1796673600,
           "exit_ts": 1796778000,
           "side": 1,
-          "entry": 3793.3999023,
-          "exit": 3763.7882941,
-          "net_usd": -2.735,
-          "cost_usd": 0.22427,
+          "entry": 3768.785,
+          "exit": 3740.2397504,
+          "net_usd": -2.73391,
+          "cost_usd": 0.23049,
           "exit_type": "STOP",
           "recalculated": true
         },
         {
           "entry_ts": 1796788800,
-          "exit_ts": 1796799600,
-          "side": 1,
-          "entry": 3801.8999023,
-          "exit": 3773.597655,
-          "net_usd": -2.73846,
-          "cost_usd": 0.23457,
-          "exit_type": "STOP",
-          "recalculated": true
-        },
-        {
-          "entry_ts": 1796806800,
           "exit_ts": 1796842800,
           "side": 1,
-          "entry": 3800.1999512,
-          "exit": 3772.0967519,
-          "net_usd": -2.73253,
-          "cost_usd": 0.23549,
+          "entry": 3776.938,
+          "exit": 3749.3832261,
+          "net_usd": -2.73525,
+          "cost_usd": 0.23867,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2037,10 +2059,10 @@
           "entry_ts": 1796878800,
           "exit_ts": 1796914800,
           "side": 1,
-          "entry": 3818.5,
-          "exit": 3768.6051442,
-          "net_usd": -2.62275,
-          "cost_usd": 0.13253,
+          "entry": 3796.228,
+          "exit": 3747.520912,
+          "net_usd": -2.62471,
+          "cost_usd": 0.13496,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2048,10 +2070,10 @@
           "entry_ts": 1797001200,
           "exit_ts": 1797012000,
           "side": -1,
-          "entry": 3711.1000977,
-          "exit": 3748.6040272,
-          "net_usd": -2.65656,
-          "cost_usd": 0.1729,
+          "entry": 3688.47,
+          "exit": 3725.1639703,
+          "net_usd": -2.65878,
+          "cost_usd": 0.1756,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2059,21 +2081,32 @@
           "entry_ts": 1797213600,
           "exit_ts": 1797249600,
           "side": -1,
-          "entry": 3733.6000977,
-          "exit": 3724.8420009,
-          "net_usd": 0.49827,
-          "cost_usd": 0.21158,
+          "entry": 3711.665,
+          "exit": 3703.4552798,
+          "net_usd": 0.48058,
+          "cost_usd": 0.22215,
           "exit_type": "STOP",
           "recalculated": true
         },
         {
           "entry_ts": 1797260400,
-          "exit_ts": 1797339600,
+          "exit_ts": 1797318000,
           "side": -1,
-          "entry": 3704.8999023,
-          "exit": 3733.7485632,
-          "net_usd": -2.70192,
-          "cost_usd": 0.22366,
+          "entry": 3683.065,
+          "exit": 3711.2847985,
+          "net_usd": -2.70497,
+          "cost_usd": 0.22723,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797343200,
+          "exit_ts": 1797343200,
+          "side": -1,
+          "entry": 3674.895,
+          "exit": 3700.3769794,
+          "net_usd": -2.72129,
+          "cost_usd": 0.25031,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2081,10 +2114,10 @@
           "entry_ts": 1797379200,
           "exit_ts": 1797447600,
           "side": -1,
-          "entry": 3716.1999512,
-          "exit": 3663.810901,
-          "net_usd": 5.29226,
-          "cost_usd": 0.27446,
+          "entry": 3694.85,
+          "exit": 3644.2809287,
+          "net_usd": 5.12358,
+          "cost_usd": 0.27418,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2092,10 +2125,10 @@
           "entry_ts": 1797469200,
           "exit_ts": 1797472800,
           "side": -1,
-          "entry": 3675.6000977,
-          "exit": 3700.4651073,
-          "net_usd": -2.74272,
-          "cost_usd": 0.25798,
+          "entry": 3656.235,
+          "exit": 3681.2818033,
+          "net_usd": -2.73095,
+          "cost_usd": 0.25397,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2103,10 +2136,10 @@
           "entry_ts": 1797519600,
           "exit_ts": 1797526800,
           "side": -1,
-          "entry": 3686.6000977,
-          "exit": 3709.067778,
-          "net_usd": -2.76336,
-          "cost_usd": 0.28547,
+          "entry": 3668.295,
+          "exit": 3690.4847736,
+          "net_usd": -2.75686,
+          "cost_usd": 0.28671,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2114,21 +2147,10 @@
           "entry_ts": 1797555600,
           "exit_ts": 1797559200,
           "side": 1,
-          "entry": 3719.5,
-          "exit": 3697.0568466,
-          "net_usd": -2.75677,
-          "cost_usd": 0.28579,
-          "exit_type": "STOP",
-          "recalculated": true
-        },
-        {
-          "entry_ts": 1797620400,
-          "exit_ts": 1797811200,
-          "side": -1,
-          "entry": 3673.3000488,
-          "exit": 3693.8664374,
-          "net_usd": -2.77301,
-          "cost_usd": 0.30893,
+          "entry": 3699.805,
+          "exit": 3677.7946156,
+          "net_usd": -2.75224,
+          "cost_usd": 0.28898,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2136,21 +2158,21 @@
           "entry_ts": 1797822000,
           "exit_ts": 1797948000,
           "side": -1,
-          "entry": 3668.8999023,
-          "exit": 3610.3653712,
-          "net_usd": 5.39688,
-          "cost_usd": 0.24559,
+          "entry": 3650.758,
+          "exit": 3593.6285199,
+          "net_usd": 5.15973,
+          "cost_usd": 0.23964,
           "exit_type": "STOP",
           "recalculated": true
         },
         {
           "entry_ts": 1797955200,
-          "exit_ts": 1798045200,
+          "exit_ts": 1798077600,
           "side": -1,
-          "entry": 3620.1000977,
-          "exit": 3613.1982588,
-          "net_usd": 0.39671,
-          "cost_usd": 0.22981,
+          "entry": 3603.395,
+          "exit": 3629.9885598,
+          "net_usd": -2.70435,
+          "cost_usd": 0.23507,
           "exit_type": "STOP",
           "recalculated": true
         }
@@ -2262,9 +2284,33 @@
           "risk_fraction": 0.0025
         },
         {
+          "entry_ts": 1795690800,
+          "side": -1,
+          "entry": 3555.575,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1795798800,
+          "side": 1,
+          "entry": 3634.288,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796036400,
+          "side": 1,
+          "entry": 3662.09,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
           "entry_ts": 1796050800,
           "side": 1,
-          "entry": 3679.89990234375,
+          "entry": 3653.77,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2272,7 +2318,7 @@
         {
           "entry_ts": 1796097600,
           "side": 1,
-          "entry": 3667.0,
+          "entry": 3640.375,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2280,7 +2326,7 @@
         {
           "entry_ts": 1796263200,
           "side": 1,
-          "entry": 3687.39990234375,
+          "entry": 3662.485,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2288,7 +2334,7 @@
         {
           "entry_ts": 1796392800,
           "side": 1,
-          "entry": 3732.199951171875,
+          "entry": 3708.009,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2296,7 +2342,7 @@
         {
           "entry_ts": 1796655600,
           "side": 1,
-          "entry": 3808.800048828125,
+          "entry": 3783.155,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2304,7 +2350,7 @@
         {
           "entry_ts": 1796673600,
           "side": 1,
-          "entry": 3793.39990234375,
+          "entry": 3768.785,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2312,15 +2358,7 @@
         {
           "entry_ts": 1796788800,
           "side": 1,
-          "entry": 3801.89990234375,
-          "reason": "ema20_retest",
-          "risk_fraction": 0.0025,
-          "recalculated": true
-        },
-        {
-          "entry_ts": 1796806800,
-          "side": 1,
-          "entry": 3800.199951171875,
+          "entry": 3776.938,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2328,7 +2366,7 @@
         {
           "entry_ts": 1796878800,
           "side": 1,
-          "entry": 3818.5,
+          "entry": 3796.228,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2336,7 +2374,7 @@
         {
           "entry_ts": 1797001200,
           "side": -1,
-          "entry": 3711.10009765625,
+          "entry": 3688.47,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2344,7 +2382,7 @@
         {
           "entry_ts": 1797213600,
           "side": -1,
-          "entry": 3733.60009765625,
+          "entry": 3711.665,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2352,7 +2390,15 @@
         {
           "entry_ts": 1797260400,
           "side": -1,
-          "entry": 3704.89990234375,
+          "entry": 3683.065,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797343200,
+          "side": -1,
+          "entry": 3674.895,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2360,7 +2406,7 @@
         {
           "entry_ts": 1797379200,
           "side": -1,
-          "entry": 3716.199951171875,
+          "entry": 3694.85,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2368,7 +2414,7 @@
         {
           "entry_ts": 1797469200,
           "side": -1,
-          "entry": 3675.60009765625,
+          "entry": 3656.235,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2376,7 +2422,7 @@
         {
           "entry_ts": 1797519600,
           "side": -1,
-          "entry": 3686.60009765625,
+          "entry": 3668.295,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2384,15 +2430,7 @@
         {
           "entry_ts": 1797555600,
           "side": 1,
-          "entry": 3719.5,
-          "reason": "ema20_retest",
-          "risk_fraction": 0.0025,
-          "recalculated": true
-        },
-        {
-          "entry_ts": 1797620400,
-          "side": -1,
-          "entry": 3673.300048828125,
+          "entry": 3699.805,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2400,7 +2438,7 @@
         {
           "entry_ts": 1797822000,
           "side": -1,
-          "entry": 3668.89990234375,
+          "entry": 3650.758,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2408,7 +2446,7 @@
         {
           "entry_ts": 1797955200,
           "side": -1,
-          "entry": 3620.10009765625,
+          "entry": 3603.395,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2416,19 +2454,30 @@
       ],
       "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 407,
-        "gap": 27,
-        "cooldown": 33,
-        "in_position": 368,
-        "entered": 34,
-        "exited": 34,
+        "no_setup": 427,
+        "gap": 25,
+        "cooldown": 35,
+        "in_position": 388,
+        "entered": 36,
+        "exited": 36,
         "invalid": 0
       },
-      "last_exit_ts": 1798045200
+      "last_exit_ts": 1798077600
     },
     "XAUUSD:channel10": {
-      "equity": 1007.1655842354357,
-      "position": null,
+      "equity": 1011.8711651262246,
+      "position": {
+        "side": 1,
+        "entry": 3635.135,
+        "start": 1798084800,
+        "qty": 0.12669709173641727,
+        "stop": 3639.510110287561,
+        "initial_r": 19.966345542313988,
+        "best_close": 3656.825,
+        "stop_updates": 3,
+        "held_bars": 6,
+        "recalculated": true
+      },
       "closed": [
         {
           "entry_ts": 1793365200,
@@ -2591,13 +2640,24 @@
           "exit_type": "STOP"
         },
         {
-          "entry_ts": 1795996800,
-          "exit_ts": 1796043600,
+          "entry_ts": 1795744800,
+          "exit_ts": 1795784400,
           "side": 1,
-          "entry": 3719.8000488,
-          "exit": 3663.0507289,
-          "net_usd": -2.66995,
-          "cost_usd": 0.11628,
+          "entry": 3594.045,
+          "exit": 3654.7859326,
+          "net_usd": 6.32762,
+          "cost_usd": 0.27582,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1795996800,
+          "exit_ts": 1796004000,
+          "side": 1,
+          "entry": 3693.835,
+          "exit": 3658.8010463,
+          "net_usd": -2.75824,
+          "cost_usd": 0.18874,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2605,32 +2665,21 @@
           "entry_ts": 1796108400,
           "exit_ts": 1796137200,
           "side": 1,
-          "entry": 3672.6000977,
-          "exit": 3640.3905185,
-          "net_usd": -2.7494,
-          "cost_usd": 0.2024,
+          "entry": 3645.875,
+          "exit": 3614.2506753,
+          "net_usd": -2.76851,
+          "cost_usd": 0.20591,
           "exit_type": "STOP",
           "recalculated": true
         },
         {
-          "entry_ts": 1796173200,
-          "exit_ts": 1796187600,
+          "entry_ts": 1796169600,
+          "exit_ts": 1796198400,
           "side": -1,
-          "entry": 3611.3999023,
-          "exit": 3637.9980483,
-          "net_usd": -2.78244,
-          "cost_usd": 0.24231,
-          "exit_type": "STOP",
-          "recalculated": true
-        },
-        {
-          "entry_ts": 1796216400,
-          "exit_ts": 1796252400,
-          "side": 1,
-          "entry": 3665.5,
-          "exit": 3667.6782173,
-          "net_usd": -0.04548,
-          "cost_usd": 0.30054,
+          "entry": 3595.045,
+          "exit": 3620.5603304,
+          "net_usd": -2.80863,
+          "cost_usd": 0.25296,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2638,10 +2687,10 @@
           "entry_ts": 1796266800,
           "exit_ts": 1796274000,
           "side": 1,
-          "entry": 3698.5,
-          "exit": 3671.7609174,
-          "net_usd": -2.77743,
-          "cost_usd": 0.24437,
+          "entry": 3672.905,
+          "exit": 3646.6145818,
+          "net_usd": -2.79701,
+          "cost_usd": 0.24835,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2649,10 +2698,10 @@
           "entry_ts": 1796281200,
           "exit_ts": 1796284800,
           "side": 1,
-          "entry": 3707.8000488,
-          "exit": 3676.1033528,
-          "net_usd": -2.73208,
-          "cost_usd": 0.20596,
+          "entry": 3681.575,
+          "exit": 3650.5715606,
+          "net_usd": -2.75204,
+          "cost_usd": 0.21038,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2660,10 +2709,10 @@
           "entry_ts": 1796292000,
           "exit_ts": 1796338800,
           "side": 1,
-          "entry": 3724.8000488,
-          "exit": 3754.2929482,
-          "net_usd": 1.75306,
-          "cost_usd": 0.17075,
+          "entry": 3698.845,
+          "exit": 3728.4120416,
+          "net_usd": 1.81389,
+          "cost_usd": 0.17485,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2671,10 +2720,10 @@
           "entry_ts": 1796392800,
           "exit_ts": 1796605200,
           "side": 1,
-          "entry": 3732.1999512,
-          "exit": 3790.4214208,
-          "net_usd": 3.53259,
-          "cost_usd": 0.16732,
+          "entry": 3708.009,
+          "exit": 3774.5500506,
+          "net_usd": 4.15289,
+          "cost_usd": 0.17014,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2682,10 +2731,10 @@
           "entry_ts": 1796792400,
           "exit_ts": 1796792400,
           "side": 1,
-          "entry": 3806.0,
-          "exit": 3779.8113759,
-          "net_usd": -2.78925,
-          "cost_usd": 0.25675,
+          "entry": 3781.358,
+          "exit": 3755.893796,
+          "net_usd": -2.81384,
+          "cost_usd": 0.26414,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2693,10 +2742,10 @@
           "entry_ts": 1796828400,
           "exit_ts": 1796842800,
           "side": 1,
-          "entry": 3817.6999512,
-          "exit": 3794.384765,
-          "net_usd": -2.81412,
-          "cost_usd": 0.28859,
+          "entry": 3793.055,
+          "exit": 3770.1513946,
+          "net_usd": -2.83654,
+          "cost_usd": 0.29387,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2704,21 +2753,21 @@
           "entry_ts": 1796850000,
           "exit_ts": 1796864400,
           "side": 1,
-          "entry": 3876.8999023,
-          "exit": 3821.5149919,
-          "net_usd": -2.64101,
-          "cost_usd": 0.12252,
+          "entry": 3850.035,
+          "exit": 3796.0605271,
+          "net_usd": -2.66129,
+          "cost_usd": 0.12572,
           "exit_type": "STOP",
           "recalculated": true
         },
         {
-          "entry_ts": 1796918400,
+          "entry_ts": 1796925600,
           "exit_ts": 1796972400,
           "side": -1,
-          "entry": 3757.5,
-          "exit": 3698.1224442,
-          "net_usd": 3.0516,
-          "cost_usd": 0.14027,
+          "entry": 3722.375,
+          "exit": 3676.2497255,
+          "net_usd": 2.50858,
+          "cost_usd": 0.14921,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2726,10 +2775,10 @@
           "entry_ts": 1797224400,
           "exit_ts": 1797292800,
           "side": -1,
-          "entry": 3721.6999512,
-          "exit": 3705.1364211,
-          "net_usd": 1.33478,
-          "cost_usd": 0.24847,
+          "entry": 3700.74,
+          "exit": 3683.0155316,
+          "net_usd": 1.51318,
+          "cost_usd": 0.25829,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2737,10 +2786,10 @@
           "entry_ts": 1797343200,
           "exit_ts": 1797343200,
           "side": -1,
-          "entry": 3696.1000977,
-          "exit": 3721.7463717,
-          "net_usd": -2.77825,
-          "cost_usd": 0.2554,
+          "entry": 3674.895,
+          "exit": 3700.3769794,
+          "net_usd": -2.79618,
+          "cost_usd": 0.2572,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2748,10 +2797,10 @@
           "entry_ts": 1797411600,
           "exit_ts": 1797447600,
           "side": -1,
-          "entry": 3685.3000488,
-          "exit": 3663.810901,
-          "net_usd": 2.17759,
-          "cost_usd": 0.29609,
+          "entry": 3665.745,
+          "exit": 3644.2809287,
+          "net_usd": 2.22157,
+          "cost_usd": 0.30065,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2759,21 +2808,21 @@
           "entry_ts": 1797519600,
           "exit_ts": 1797526800,
           "side": -1,
-          "entry": 3686.6000977,
-          "exit": 3709.067778,
-          "net_usd": -2.81183,
-          "cost_usd": 0.29048,
+          "entry": 3668.295,
+          "exit": 3690.4847736,
+          "net_usd": -2.83207,
+          "cost_usd": 0.29453,
           "exit_type": "STOP",
           "recalculated": true
         },
         {
-          "entry_ts": 1797584400,
+          "entry_ts": 1797588000,
           "exit_ts": 1797613200,
           "side": -1,
-          "entry": 3683.3999023,
-          "exit": 3672.0228697,
-          "net_usd": 1.16738,
-          "cost_usd": 0.34141,
+          "entry": 3652.925,
+          "exit": 3653.7685784,
+          "net_usd": -0.43979,
+          "cost_usd": 0.3307,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2781,10 +2830,10 @@
           "entry_ts": 1797858000,
           "exit_ts": 1797948000,
           "side": -1,
-          "entry": 3655.3000488,
-          "exit": 3610.3653712,
-          "net_usd": 5.95493,
-          "cost_usd": 0.35722,
+          "entry": 3637.735,
+          "exit": 3593.6285199,
+          "net_usd": 5.8447,
+          "cost_usd": 0.35581,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2792,10 +2841,10 @@
           "entry_ts": 1798002000,
           "exit_ts": 1798009200,
           "side": -1,
-          "entry": 3597.3999023,
-          "exit": 3616.5780846,
-          "net_usd": -2.86549,
-          "cost_usd": 0.33337,
+          "entry": 3583.568,
+          "exit": 3602.7450871,
+          "net_usd": -2.87763,
+          "cost_usd": 0.33366,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -2803,10 +2852,10 @@
           "entry_ts": 1798034400,
           "exit_ts": 1798045200,
           "side": -1,
-          "entry": 3591.8000488,
-          "exit": 3613.39821,
-          "net_usd": -2.81978,
-          "cost_usd": 0.29482,
+          "entry": 3577.905,
+          "exit": 3598.9432834,
+          "net_usd": -2.83966,
+          "cost_usd": 0.30288,
           "exit_type": "STOP",
           "recalculated": true
         }
@@ -2925,9 +2974,17 @@
           "risk_fraction": 0.0025
         },
         {
+          "entry_ts": 1795744800,
+          "side": 1,
+          "entry": 3594.045,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
           "entry_ts": 1795996800,
           "side": 1,
-          "entry": 3719.800048828125,
+          "entry": 3693.835,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2935,23 +2992,15 @@
         {
           "entry_ts": 1796108400,
           "side": 1,
-          "entry": 3672.60009765625,
+          "entry": 3645.875,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
         },
         {
-          "entry_ts": 1796173200,
+          "entry_ts": 1796169600,
           "side": -1,
-          "entry": 3611.39990234375,
-          "reason": "channel10",
-          "risk_fraction": 0.0025,
-          "recalculated": true
-        },
-        {
-          "entry_ts": 1796216400,
-          "side": 1,
-          "entry": 3665.5,
+          "entry": 3595.045,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2959,7 +3008,7 @@
         {
           "entry_ts": 1796266800,
           "side": 1,
-          "entry": 3698.5,
+          "entry": 3672.905,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2967,7 +3016,7 @@
         {
           "entry_ts": 1796281200,
           "side": 1,
-          "entry": 3707.800048828125,
+          "entry": 3681.575,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2975,7 +3024,7 @@
         {
           "entry_ts": 1796292000,
           "side": 1,
-          "entry": 3724.800048828125,
+          "entry": 3698.845,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2983,7 +3032,7 @@
         {
           "entry_ts": 1796392800,
           "side": 1,
-          "entry": 3732.199951171875,
+          "entry": 3708.009,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2991,7 +3040,7 @@
         {
           "entry_ts": 1796792400,
           "side": 1,
-          "entry": 3806.0,
+          "entry": 3781.358,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -2999,7 +3048,7 @@
         {
           "entry_ts": 1796828400,
           "side": 1,
-          "entry": 3817.699951171875,
+          "entry": 3793.055,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3007,15 +3056,15 @@
         {
           "entry_ts": 1796850000,
           "side": 1,
-          "entry": 3876.89990234375,
+          "entry": 3850.035,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
         },
         {
-          "entry_ts": 1796918400,
+          "entry_ts": 1796925600,
           "side": -1,
-          "entry": 3757.5,
+          "entry": 3722.375,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3023,7 +3072,7 @@
         {
           "entry_ts": 1797224400,
           "side": -1,
-          "entry": 3721.699951171875,
+          "entry": 3700.74,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3031,7 +3080,7 @@
         {
           "entry_ts": 1797343200,
           "side": -1,
-          "entry": 3696.10009765625,
+          "entry": 3674.895,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3039,7 +3088,7 @@
         {
           "entry_ts": 1797411600,
           "side": -1,
-          "entry": 3685.300048828125,
+          "entry": 3665.745,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3047,15 +3096,15 @@
         {
           "entry_ts": 1797519600,
           "side": -1,
-          "entry": 3686.60009765625,
+          "entry": 3668.295,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
         },
         {
-          "entry_ts": 1797584400,
+          "entry_ts": 1797588000,
           "side": -1,
-          "entry": 3683.39990234375,
+          "entry": 3652.925,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3063,7 +3112,7 @@
         {
           "entry_ts": 1797858000,
           "side": -1,
-          "entry": 3655.300048828125,
+          "entry": 3637.735,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3071,7 +3120,7 @@
         {
           "entry_ts": 1798002000,
           "side": -1,
-          "entry": 3597.39990234375,
+          "entry": 3583.568,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3079,26 +3128,34 @@
         {
           "entry_ts": 1798034400,
           "side": -1,
-          "entry": 3591.800048828125,
+          "entry": 3577.905,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1798084800,
+          "side": 1,
+          "entry": 3635.135,
           "reason": "channel10",
           "risk_fraction": 0.0025,
           "recalculated": true
         }
       ],
-      "last_reason": "Aguardando setup H1 com candle fechado",
+      "last_reason": "Posição virtual aberta; stop acompanhado",
       "diagnostics": {
-        "no_setup": 426,
-        "gap": 25,
+        "no_setup": 467,
+        "gap": 26,
         "cooldown": 36,
-        "in_position": 350,
-        "entered": 36,
+        "in_position": 348,
+        "entered": 37,
         "exited": 36,
         "invalid": 0
       },
       "last_exit_ts": 1798045200
     },
     "XAUUSD:rsi50": {
-      "equity": 1003.846299086364,
+      "equity": 996.5745238972423,
       "position": null,
       "closed": [
         {
@@ -3272,13 +3329,46 @@
           "exit_type": "STOP"
         },
         {
-          "entry_ts": 1796050800,
-          "exit_ts": 1796083200,
+          "entry_ts": 1795690800,
+          "exit_ts": 1795741200,
+          "side": -1,
+          "entry": 3555.575,
+          "exit": 3588.9917718,
+          "net_usd": -2.70718,
+          "cost_usd": 0.18848,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1795802400,
+          "exit_ts": 1796004000,
           "side": 1,
-          "entry": 3679.8999023,
-          "exit": 3643.1311638,
-          "net_usd": -2.69428,
-          "cost_usd": 0.17557,
+          "entry": 3648.005,
+          "exit": 3658.8010463,
+          "net_usd": 0.71502,
+          "cost_usd": 0.22195,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796036400,
+          "exit_ts": 1796043600,
+          "side": 1,
+          "entry": 3662.09,
+          "exit": 3634.8863446,
+          "net_usd": -2.74972,
+          "cost_usd": 0.23599,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796050800,
+          "exit_ts": 1796079600,
+          "side": 1,
+          "entry": 3653.77,
+          "exit": 3619.8090615,
+          "net_usd": -2.69477,
+          "cost_usd": 0.18792,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3286,10 +3376,10 @@
           "entry_ts": 1796097600,
           "exit_ts": 1796137200,
           "side": 1,
-          "entry": 3667.0,
-          "exit": 3632.3338583,
-          "net_usd": -2.69709,
-          "cost_usd": 0.18512,
+          "entry": 3640.375,
+          "exit": 3606.4290588,
+          "net_usd": -2.68692,
+          "cost_usd": 0.1868,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3297,10 +3387,10 @@
           "entry_ts": 1796263200,
           "exit_ts": 1796338800,
           "side": 1,
-          "entry": 3687.3999023,
-          "exit": 3754.2929482,
-          "net_usd": 6.32195,
-          "cost_usd": 0.25613,
+          "entry": 3662.485,
+          "exit": 3728.4120416,
+          "net_usd": 6.32116,
+          "cost_usd": 0.25816,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3308,10 +3398,10 @@
           "entry_ts": 1796346000,
           "exit_ts": 1796349600,
           "side": 1,
-          "entry": 3765.8000488,
-          "exit": 3735.2898022,
-          "net_usd": -2.73796,
-          "cost_usd": 0.21693,
+          "entry": 3741.585,
+          "exit": 3711.6875334,
+          "net_usd": -2.72813,
+          "cost_usd": 0.21894,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3319,10 +3409,10 @@
           "entry_ts": 1796392800,
           "exit_ts": 1796605200,
           "side": 1,
-          "entry": 3732.1999512,
-          "exit": 3790.4214208,
-          "net_usd": 3.51932,
-          "cost_usd": 0.16669,
+          "entry": 3708.009,
+          "exit": 3774.5500506,
+          "net_usd": 4.09248,
+          "cost_usd": 0.16767,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3330,21 +3420,21 @@
           "entry_ts": 1796626800,
           "exit_ts": 1796756400,
           "side": 1,
-          "entry": 3789.6999512,
-          "exit": 3787.8999023,
-          "net_usd": -0.31415,
-          "cost_usd": 0.18714,
+          "entry": 3764.35,
+          "exit": 3763.475,
+          "net_usd": -0.27437,
+          "cost_usd": 0.20597,
           "exit_type": "TIME",
           "recalculated": true
         },
         {
           "entry_ts": 1796788800,
-          "exit_ts": 1796799600,
+          "exit_ts": 1796842800,
           "side": 1,
-          "entry": 3801.8999023,
-          "exit": 3773.597655,
-          "net_usd": -2.75849,
-          "cost_usd": 0.23629,
+          "entry": 3776.938,
+          "exit": 3749.3832261,
+          "net_usd": -2.75206,
+          "cost_usd": 0.24014,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3352,10 +3442,10 @@
           "entry_ts": 1796878800,
           "exit_ts": 1796914800,
           "side": 1,
-          "entry": 3818.5,
-          "exit": 3768.6051442,
-          "net_usd": -2.64917,
-          "cost_usd": 0.13387,
+          "entry": 3796.228,
+          "exit": 3747.520912,
+          "net_usd": -2.64084,
+          "cost_usd": 0.13579,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3363,10 +3453,10 @@
           "entry_ts": 1797001200,
           "exit_ts": 1797012000,
           "side": -1,
-          "entry": 3711.1000977,
-          "exit": 3748.6040272,
-          "net_usd": -2.68333,
-          "cost_usd": 0.17465,
+          "entry": 3688.47,
+          "exit": 3725.1639703,
+          "net_usd": -2.67512,
+          "cost_usd": 0.17667,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3374,21 +3464,32 @@
           "entry_ts": 1797213600,
           "exit_ts": 1797249600,
           "side": -1,
-          "entry": 3733.6000977,
-          "exit": 3724.8420009,
-          "net_usd": 0.50329,
-          "cost_usd": 0.21371,
+          "entry": 3711.665,
+          "exit": 3703.4552798,
+          "net_usd": 0.48354,
+          "cost_usd": 0.22352,
           "exit_type": "STOP",
           "recalculated": true
         },
         {
           "entry_ts": 1797260400,
-          "exit_ts": 1797339600,
+          "exit_ts": 1797318000,
           "side": -1,
-          "entry": 3704.8999023,
-          "exit": 3733.7485632,
-          "net_usd": -2.72914,
-          "cost_usd": 0.22591,
+          "entry": 3683.065,
+          "exit": 3711.2847985,
+          "net_usd": -2.72159,
+          "cost_usd": 0.22863,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797343200,
+          "exit_ts": 1797343200,
+          "side": -1,
+          "entry": 3674.895,
+          "exit": 3700.3769794,
+          "net_usd": -2.73801,
+          "cost_usd": 0.25185,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3396,10 +3497,10 @@
           "entry_ts": 1797379200,
           "exit_ts": 1797447600,
           "side": -1,
-          "entry": 3716.1999512,
-          "exit": 3663.810901,
-          "net_usd": 5.34558,
-          "cost_usd": 0.27723,
+          "entry": 3694.85,
+          "exit": 3644.2809287,
+          "net_usd": 5.15507,
+          "cost_usd": 0.27587,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3407,10 +3508,10 @@
           "entry_ts": 1797519600,
           "exit_ts": 1797526800,
           "side": -1,
-          "entry": 3686.6000977,
-          "exit": 3709.067778,
-          "net_usd": -2.79892,
-          "cost_usd": 0.28915,
+          "entry": 3668.295,
+          "exit": 3690.4847736,
+          "net_usd": -2.78147,
+          "cost_usd": 0.28927,
           "exit_type": "STOP",
           "recalculated": true
         },
@@ -3418,21 +3519,21 @@
           "entry_ts": 1797822000,
           "exit_ts": 1797948000,
           "side": -1,
-          "entry": 3668.8999023,
-          "exit": 3610.3653712,
-          "net_usd": 5.4971,
-          "cost_usd": 0.25015,
+          "entry": 3650.758,
+          "exit": 3593.6285199,
+          "net_usd": 5.22037,
+          "cost_usd": 0.24245,
           "exit_type": "STOP",
           "recalculated": true
         },
         {
           "entry_ts": 1797958800,
-          "exit_ts": 1798059600,
+          "exit_ts": 1798056000,
           "side": -1,
-          "entry": 3612.5,
-          "exit": 3638.6678705,
-          "net_usd": -2.76058,
-          "cost_usd": 0.24407,
+          "entry": 3596.005,
+          "exit": 3621.5767518,
+          "net_usd": -2.7451,
+          "cost_usd": 0.2468,
           "exit_type": "STOP",
           "recalculated": true
         }
@@ -3558,9 +3659,33 @@
           "risk_fraction": 0.0025
         },
         {
+          "entry_ts": 1795690800,
+          "side": -1,
+          "entry": 3555.575,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1795802400,
+          "side": 1,
+          "entry": 3648.005,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796036400,
+          "side": 1,
+          "entry": 3662.09,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
           "entry_ts": 1796050800,
           "side": 1,
-          "entry": 3679.89990234375,
+          "entry": 3653.77,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3568,7 +3693,7 @@
         {
           "entry_ts": 1796097600,
           "side": 1,
-          "entry": 3667.0,
+          "entry": 3640.375,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3576,7 +3701,7 @@
         {
           "entry_ts": 1796263200,
           "side": 1,
-          "entry": 3687.39990234375,
+          "entry": 3662.485,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3584,7 +3709,7 @@
         {
           "entry_ts": 1796346000,
           "side": 1,
-          "entry": 3765.800048828125,
+          "entry": 3741.585,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3592,7 +3717,7 @@
         {
           "entry_ts": 1796392800,
           "side": 1,
-          "entry": 3732.199951171875,
+          "entry": 3708.009,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3600,7 +3725,7 @@
         {
           "entry_ts": 1796626800,
           "side": 1,
-          "entry": 3789.699951171875,
+          "entry": 3764.35,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3608,7 +3733,7 @@
         {
           "entry_ts": 1796788800,
           "side": 1,
-          "entry": 3801.89990234375,
+          "entry": 3776.938,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3616,7 +3741,7 @@
         {
           "entry_ts": 1796878800,
           "side": 1,
-          "entry": 3818.5,
+          "entry": 3796.228,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3624,7 +3749,7 @@
         {
           "entry_ts": 1797001200,
           "side": -1,
-          "entry": 3711.10009765625,
+          "entry": 3688.47,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3632,7 +3757,7 @@
         {
           "entry_ts": 1797213600,
           "side": -1,
-          "entry": 3733.60009765625,
+          "entry": 3711.665,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3640,7 +3765,15 @@
         {
           "entry_ts": 1797260400,
           "side": -1,
-          "entry": 3704.89990234375,
+          "entry": 3683.065,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797343200,
+          "side": -1,
+          "entry": 3674.895,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3648,7 +3781,7 @@
         {
           "entry_ts": 1797379200,
           "side": -1,
-          "entry": 3716.199951171875,
+          "entry": 3694.85,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3656,7 +3789,7 @@
         {
           "entry_ts": 1797519600,
           "side": -1,
-          "entry": 3686.60009765625,
+          "entry": 3668.295,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3664,7 +3797,7 @@
         {
           "entry_ts": 1797822000,
           "side": -1,
-          "entry": 3668.89990234375,
+          "entry": 3650.758,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3672,7 +3805,7 @@
         {
           "entry_ts": 1797958800,
           "side": -1,
-          "entry": 3612.5,
+          "entry": 3596.005,
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
@@ -3680,15 +3813,15 @@
       ],
       "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 386,
-        "gap": 28,
-        "cooldown": 30,
-        "in_position": 391,
-        "entered": 32,
-        "exited": 32,
+        "no_setup": 397,
+        "gap": 26,
+        "cooldown": 35,
+        "in_position": 417,
+        "entered": 36,
+        "exited": 36,
         "invalid": 0
       },
-      "last_exit_ts": 1798059600
+      "last_exit_ts": 1798056000
     },
     "US500:ema20_retest": {
       "equity": 1005.425340617485,
