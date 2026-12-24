@@ -8,6 +8,7 @@ from .feed import MARKETS,get_bars
 from .monitor import empty_state,scan_market,report,date_local
 from .private_chat import load_chat, save_chat
 from .gold_forward import process as process_gold
+from .restart_gap import apply as restart_gap
 from .leveraged_gold import process as process_leveraged
 from .daily_digest import digest as ten_bot_digest
 from .bb_rebound_mtf import fetch_15m as fetch_usdcad_m15, process as process_bb20
@@ -97,6 +98,10 @@ def run(mode="scan",*,statefile=STATE,reports=REPORTS,fetch=get_bars,send=telegr
 
     gold_book=leveraged_book=None
     if gold_ok:
+        # Só na execução real (estados do repositório): parada longa não gera trades.
+        if fetch is get_bars:
+            restarted=restart_gap(datasets["XAUUSD"])
+            if restarted:print("::warning::Recomeço sem entradas retroativas: "+", ".join(restarted))
         gold_book=process_gold(datasets["XAUUSD"])
         leveraged_book=process_leveraged(datasets["XAUUSD"])
     else:
