@@ -9073,9 +9073,9 @@
           "asset": "XAUUSD",
           "atr": 16.198358326127078,
           "close": 3625.300048828125,
-          "directional_move_atr": null,
-          "eval": null,
-          "evaluated_at": null,
+          "directional_move_atr": 0.12963,
+          "eval": "neutro",
+          "evaluated_at": 1798070400,
           "id": "XAUUSD:momentum_x:1798045200",
           "side": 1,
           "strategy": "momentum_x",
@@ -9107,7 +9107,7 @@
         }
       ],
       "source": "GC=F",
-      "watermark": 1798066800
+      "watermark": 1798070400
     },
     "XTIUSD": {
       "signals": [
