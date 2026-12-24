@@ -1792,7 +1792,7 @@
       "last_exit_ts": 1795622400
     },
     "XAUUSD:ema20_retest": {
-      "equity": 1002.5683978476347,
+      "equity": 988.6529504745906,
       "position": null,
       "closed": [
         {
@@ -1944,6 +1944,215 @@
           "net_usd": -2.64754,
           "cost_usd": 0.1345,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1796050800,
+          "exit_ts": 1796083200,
+          "side": 1,
+          "entry": 3679.8999023,
+          "exit": 3643.1311638,
+          "net_usd": -2.68114,
+          "cost_usd": 0.17472,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796097600,
+          "exit_ts": 1796137200,
+          "side": 1,
+          "entry": 3667.0,
+          "exit": 3632.3338583,
+          "net_usd": -2.68394,
+          "cost_usd": 0.18422,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796263200,
+          "exit_ts": 1796338800,
+          "side": 1,
+          "entry": 3687.3999023,
+          "exit": 3754.2929482,
+          "net_usd": 6.29112,
+          "cost_usd": 0.25488,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796392800,
+          "exit_ts": 1796605200,
+          "side": 1,
+          "entry": 3732.1999512,
+          "exit": 3790.4214208,
+          "net_usd": 3.51169,
+          "cost_usd": 0.16633,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796655600,
+          "exit_ts": 1796662800,
+          "side": 1,
+          "entry": 3808.8000488,
+          "exit": 3774.8305371,
+          "net_usd": -2.71423,
+          "cost_usd": 0.19671,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796673600,
+          "exit_ts": 1796778000,
+          "side": 1,
+          "entry": 3793.3999023,
+          "exit": 3763.7882941,
+          "net_usd": -2.735,
+          "cost_usd": 0.22427,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796788800,
+          "exit_ts": 1796799600,
+          "side": 1,
+          "entry": 3801.8999023,
+          "exit": 3773.597655,
+          "net_usd": -2.73846,
+          "cost_usd": 0.23457,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796806800,
+          "exit_ts": 1796842800,
+          "side": 1,
+          "entry": 3800.1999512,
+          "exit": 3772.0967519,
+          "net_usd": -2.73253,
+          "cost_usd": 0.23549,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796878800,
+          "exit_ts": 1796914800,
+          "side": 1,
+          "entry": 3818.5,
+          "exit": 3768.6051442,
+          "net_usd": -2.62275,
+          "cost_usd": 0.13253,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797001200,
+          "exit_ts": 1797012000,
+          "side": -1,
+          "entry": 3711.1000977,
+          "exit": 3748.6040272,
+          "net_usd": -2.65656,
+          "cost_usd": 0.1729,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797213600,
+          "exit_ts": 1797249600,
+          "side": -1,
+          "entry": 3733.6000977,
+          "exit": 3724.8420009,
+          "net_usd": 0.49827,
+          "cost_usd": 0.21158,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797260400,
+          "exit_ts": 1797339600,
+          "side": -1,
+          "entry": 3704.8999023,
+          "exit": 3733.7485632,
+          "net_usd": -2.70192,
+          "cost_usd": 0.22366,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797379200,
+          "exit_ts": 1797447600,
+          "side": -1,
+          "entry": 3716.1999512,
+          "exit": 3663.810901,
+          "net_usd": 5.29226,
+          "cost_usd": 0.27446,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797469200,
+          "exit_ts": 1797472800,
+          "side": -1,
+          "entry": 3675.6000977,
+          "exit": 3700.4651073,
+          "net_usd": -2.74272,
+          "cost_usd": 0.25798,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797519600,
+          "exit_ts": 1797526800,
+          "side": -1,
+          "entry": 3686.6000977,
+          "exit": 3709.067778,
+          "net_usd": -2.76336,
+          "cost_usd": 0.28547,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797555600,
+          "exit_ts": 1797559200,
+          "side": 1,
+          "entry": 3719.5,
+          "exit": 3697.0568466,
+          "net_usd": -2.75677,
+          "cost_usd": 0.28579,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797620400,
+          "exit_ts": 1797811200,
+          "side": -1,
+          "entry": 3673.3000488,
+          "exit": 3693.8664374,
+          "net_usd": -2.77301,
+          "cost_usd": 0.30893,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797822000,
+          "exit_ts": 1797948000,
+          "side": -1,
+          "entry": 3668.8999023,
+          "exit": 3610.3653712,
+          "net_usd": 5.39688,
+          "cost_usd": 0.24559,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797955200,
+          "exit_ts": 1798045200,
+          "side": -1,
+          "entry": 3620.1000977,
+          "exit": 3613.1982588,
+          "net_usd": 0.39671,
+          "cost_usd": 0.22981,
+          "exit_type": "STOP",
+          "recalculated": true
         }
       ],
       "entries": [
@@ -2051,22 +2260,174 @@
           "entry": 3503.800048828125,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025
+        },
+        {
+          "entry_ts": 1796050800,
+          "side": 1,
+          "entry": 3679.89990234375,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796097600,
+          "side": 1,
+          "entry": 3667.0,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796263200,
+          "side": 1,
+          "entry": 3687.39990234375,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796392800,
+          "side": 1,
+          "entry": 3732.199951171875,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796655600,
+          "side": 1,
+          "entry": 3808.800048828125,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796673600,
+          "side": 1,
+          "entry": 3793.39990234375,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796788800,
+          "side": 1,
+          "entry": 3801.89990234375,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796806800,
+          "side": 1,
+          "entry": 3800.199951171875,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796878800,
+          "side": 1,
+          "entry": 3818.5,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797001200,
+          "side": -1,
+          "entry": 3711.10009765625,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797213600,
+          "side": -1,
+          "entry": 3733.60009765625,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797260400,
+          "side": -1,
+          "entry": 3704.89990234375,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797379200,
+          "side": -1,
+          "entry": 3716.199951171875,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797469200,
+          "side": -1,
+          "entry": 3675.60009765625,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797519600,
+          "side": -1,
+          "entry": 3686.60009765625,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797555600,
+          "side": 1,
+          "entry": 3719.5,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797620400,
+          "side": -1,
+          "entry": 3673.300048828125,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797822000,
+          "side": -1,
+          "entry": 3668.89990234375,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797955200,
+          "side": -1,
+          "entry": 3620.10009765625,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025,
+          "recalculated": true
         }
       ],
-      "last_reason": "Aguardando setup H1 com candle fechado",
+      "last_reason": "Sem entrada: lacuna entre candles",
       "diagnostics": {
-        "no_setup": 255,
-        "gap": 16,
-        "cooldown": 14,
-        "in_position": 129,
-        "entered": 15,
-        "exited": 15,
+        "no_setup": 402,
+        "gap": 27,
+        "cooldown": 33,
+        "in_position": 368,
+        "entered": 34,
+        "exited": 34,
         "invalid": 0
       },
-      "last_exit_ts": 1795626000
+      "last_exit_ts": 1798045200
     },
     "XAUUSD:channel10": {
-      "equity": 1021.4701630494319,
+      "equity": 1007.1655842354357,
       "position": null,
       "closed": [
         {
@@ -2228,6 +2589,226 @@
           "net_usd": -2.69745,
           "cost_usd": 0.13703,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1795996800,
+          "exit_ts": 1796043600,
+          "side": 1,
+          "entry": 3719.8000488,
+          "exit": 3663.0507289,
+          "net_usd": -2.66995,
+          "cost_usd": 0.11628,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796108400,
+          "exit_ts": 1796137200,
+          "side": 1,
+          "entry": 3672.6000977,
+          "exit": 3640.3905185,
+          "net_usd": -2.7494,
+          "cost_usd": 0.2024,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796173200,
+          "exit_ts": 1796187600,
+          "side": -1,
+          "entry": 3611.3999023,
+          "exit": 3637.9980483,
+          "net_usd": -2.78244,
+          "cost_usd": 0.24231,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796216400,
+          "exit_ts": 1796252400,
+          "side": 1,
+          "entry": 3665.5,
+          "exit": 3667.6782173,
+          "net_usd": -0.04548,
+          "cost_usd": 0.30054,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796266800,
+          "exit_ts": 1796274000,
+          "side": 1,
+          "entry": 3698.5,
+          "exit": 3671.7609174,
+          "net_usd": -2.77743,
+          "cost_usd": 0.24437,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796281200,
+          "exit_ts": 1796284800,
+          "side": 1,
+          "entry": 3707.8000488,
+          "exit": 3676.1033528,
+          "net_usd": -2.73208,
+          "cost_usd": 0.20596,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796292000,
+          "exit_ts": 1796338800,
+          "side": 1,
+          "entry": 3724.8000488,
+          "exit": 3754.2929482,
+          "net_usd": 1.75306,
+          "cost_usd": 0.17075,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796392800,
+          "exit_ts": 1796605200,
+          "side": 1,
+          "entry": 3732.1999512,
+          "exit": 3790.4214208,
+          "net_usd": 3.53259,
+          "cost_usd": 0.16732,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796792400,
+          "exit_ts": 1796792400,
+          "side": 1,
+          "entry": 3806.0,
+          "exit": 3779.8113759,
+          "net_usd": -2.78925,
+          "cost_usd": 0.25675,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796828400,
+          "exit_ts": 1796842800,
+          "side": 1,
+          "entry": 3817.6999512,
+          "exit": 3794.384765,
+          "net_usd": -2.81412,
+          "cost_usd": 0.28859,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796850000,
+          "exit_ts": 1796864400,
+          "side": 1,
+          "entry": 3876.8999023,
+          "exit": 3821.5149919,
+          "net_usd": -2.64101,
+          "cost_usd": 0.12252,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796918400,
+          "exit_ts": 1796972400,
+          "side": -1,
+          "entry": 3757.5,
+          "exit": 3698.1224442,
+          "net_usd": 3.0516,
+          "cost_usd": 0.14027,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797224400,
+          "exit_ts": 1797292800,
+          "side": -1,
+          "entry": 3721.6999512,
+          "exit": 3705.1364211,
+          "net_usd": 1.33478,
+          "cost_usd": 0.24847,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797343200,
+          "exit_ts": 1797343200,
+          "side": -1,
+          "entry": 3696.1000977,
+          "exit": 3721.7463717,
+          "net_usd": -2.77825,
+          "cost_usd": 0.2554,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797411600,
+          "exit_ts": 1797447600,
+          "side": -1,
+          "entry": 3685.3000488,
+          "exit": 3663.810901,
+          "net_usd": 2.17759,
+          "cost_usd": 0.29609,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797519600,
+          "exit_ts": 1797526800,
+          "side": -1,
+          "entry": 3686.6000977,
+          "exit": 3709.067778,
+          "net_usd": -2.81183,
+          "cost_usd": 0.29048,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797584400,
+          "exit_ts": 1797613200,
+          "side": -1,
+          "entry": 3683.3999023,
+          "exit": 3672.0228697,
+          "net_usd": 1.16738,
+          "cost_usd": 0.34141,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797858000,
+          "exit_ts": 1797948000,
+          "side": -1,
+          "entry": 3655.3000488,
+          "exit": 3610.3653712,
+          "net_usd": 5.95493,
+          "cost_usd": 0.35722,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1798002000,
+          "exit_ts": 1798009200,
+          "side": -1,
+          "entry": 3597.3999023,
+          "exit": 3616.5780846,
+          "net_usd": -2.86549,
+          "cost_usd": 0.33337,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1798034400,
+          "exit_ts": 1798045200,
+          "side": -1,
+          "entry": 3591.8000488,
+          "exit": 3613.39821,
+          "net_usd": -2.81978,
+          "cost_usd": 0.29482,
+          "exit_type": "STOP",
+          "recalculated": true
         }
       ],
       "entries": [
@@ -2342,22 +2923,182 @@
           "entry": 3503.800048828125,
           "reason": "channel10",
           "risk_fraction": 0.0025
+        },
+        {
+          "entry_ts": 1795996800,
+          "side": 1,
+          "entry": 3719.800048828125,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796108400,
+          "side": 1,
+          "entry": 3672.60009765625,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796173200,
+          "side": -1,
+          "entry": 3611.39990234375,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796216400,
+          "side": 1,
+          "entry": 3665.5,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796266800,
+          "side": 1,
+          "entry": 3698.5,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796281200,
+          "side": 1,
+          "entry": 3707.800048828125,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796292000,
+          "side": 1,
+          "entry": 3724.800048828125,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796392800,
+          "side": 1,
+          "entry": 3732.199951171875,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796792400,
+          "side": 1,
+          "entry": 3806.0,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796828400,
+          "side": 1,
+          "entry": 3817.699951171875,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796850000,
+          "side": 1,
+          "entry": 3876.89990234375,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796918400,
+          "side": -1,
+          "entry": 3757.5,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797224400,
+          "side": -1,
+          "entry": 3721.699951171875,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797343200,
+          "side": -1,
+          "entry": 3696.10009765625,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797411600,
+          "side": -1,
+          "entry": 3685.300048828125,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797519600,
+          "side": -1,
+          "entry": 3686.60009765625,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797584400,
+          "side": -1,
+          "entry": 3683.39990234375,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797858000,
+          "side": -1,
+          "entry": 3655.300048828125,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1798002000,
+          "side": -1,
+          "entry": 3597.39990234375,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1798034400,
+          "side": -1,
+          "entry": 3591.800048828125,
+          "reason": "channel10",
+          "risk_fraction": 0.0025,
+          "recalculated": true
         }
       ],
-      "last_reason": "Aguardando setup H1 com candle fechado",
+      "last_reason": "Sem entrada: lacuna entre candles",
       "diagnostics": {
-        "no_setup": 205,
-        "gap": 12,
-        "cooldown": 16,
-        "in_position": 183,
-        "entered": 16,
-        "exited": 16,
+        "no_setup": 421,
+        "gap": 25,
+        "cooldown": 36,
+        "in_position": 350,
+        "entered": 36,
+        "exited": 36,
         "invalid": 0
       },
-      "last_exit_ts": 1795626000
+      "last_exit_ts": 1798045200
     },
     "XAUUSD:rsi50": {
-      "equity": 1007.482179431612,
+      "equity": 1003.846299086364,
       "position": null,
       "closed": [
         {
@@ -2529,6 +3270,171 @@
           "net_usd": -2.66051,
           "cost_usd": 0.13516,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1796050800,
+          "exit_ts": 1796083200,
+          "side": 1,
+          "entry": 3679.8999023,
+          "exit": 3643.1311638,
+          "net_usd": -2.69428,
+          "cost_usd": 0.17557,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796097600,
+          "exit_ts": 1796137200,
+          "side": 1,
+          "entry": 3667.0,
+          "exit": 3632.3338583,
+          "net_usd": -2.69709,
+          "cost_usd": 0.18512,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796263200,
+          "exit_ts": 1796338800,
+          "side": 1,
+          "entry": 3687.3999023,
+          "exit": 3754.2929482,
+          "net_usd": 6.32195,
+          "cost_usd": 0.25613,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796346000,
+          "exit_ts": 1796349600,
+          "side": 1,
+          "entry": 3765.8000488,
+          "exit": 3735.2898022,
+          "net_usd": -2.73796,
+          "cost_usd": 0.21693,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796392800,
+          "exit_ts": 1796605200,
+          "side": 1,
+          "entry": 3732.1999512,
+          "exit": 3790.4214208,
+          "net_usd": 3.51932,
+          "cost_usd": 0.16669,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796626800,
+          "exit_ts": 1796756400,
+          "side": 1,
+          "entry": 3789.6999512,
+          "exit": 3787.8999023,
+          "net_usd": -0.31415,
+          "cost_usd": 0.18714,
+          "exit_type": "TIME",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796788800,
+          "exit_ts": 1796799600,
+          "side": 1,
+          "entry": 3801.8999023,
+          "exit": 3773.597655,
+          "net_usd": -2.75849,
+          "cost_usd": 0.23629,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796878800,
+          "exit_ts": 1796914800,
+          "side": 1,
+          "entry": 3818.5,
+          "exit": 3768.6051442,
+          "net_usd": -2.64917,
+          "cost_usd": 0.13387,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797001200,
+          "exit_ts": 1797012000,
+          "side": -1,
+          "entry": 3711.1000977,
+          "exit": 3748.6040272,
+          "net_usd": -2.68333,
+          "cost_usd": 0.17465,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797213600,
+          "exit_ts": 1797249600,
+          "side": -1,
+          "entry": 3733.6000977,
+          "exit": 3724.8420009,
+          "net_usd": 0.50329,
+          "cost_usd": 0.21371,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797260400,
+          "exit_ts": 1797339600,
+          "side": -1,
+          "entry": 3704.8999023,
+          "exit": 3733.7485632,
+          "net_usd": -2.72914,
+          "cost_usd": 0.22591,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797379200,
+          "exit_ts": 1797447600,
+          "side": -1,
+          "entry": 3716.1999512,
+          "exit": 3663.810901,
+          "net_usd": 5.34558,
+          "cost_usd": 0.27723,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797519600,
+          "exit_ts": 1797526800,
+          "side": -1,
+          "entry": 3686.6000977,
+          "exit": 3709.067778,
+          "net_usd": -2.79892,
+          "cost_usd": 0.28915,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797822000,
+          "exit_ts": 1797948000,
+          "side": -1,
+          "entry": 3668.8999023,
+          "exit": 3610.3653712,
+          "net_usd": 5.4971,
+          "cost_usd": 0.25015,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797958800,
+          "exit_ts": 1798059600,
+          "side": -1,
+          "entry": 3612.5,
+          "exit": 3638.6678705,
+          "net_usd": -2.76058,
+          "cost_usd": 0.24407,
+          "exit_type": "STOP",
+          "recalculated": true
         }
       ],
       "entries": [
@@ -2650,19 +3556,139 @@
           "entry": 3503.800048828125,
           "reason": "rsi50",
           "risk_fraction": 0.0025
+        },
+        {
+          "entry_ts": 1796050800,
+          "side": 1,
+          "entry": 3679.89990234375,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796097600,
+          "side": 1,
+          "entry": 3667.0,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796263200,
+          "side": 1,
+          "entry": 3687.39990234375,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796346000,
+          "side": 1,
+          "entry": 3765.800048828125,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796392800,
+          "side": 1,
+          "entry": 3732.199951171875,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796626800,
+          "side": 1,
+          "entry": 3789.699951171875,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796788800,
+          "side": 1,
+          "entry": 3801.89990234375,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796878800,
+          "side": 1,
+          "entry": 3818.5,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797001200,
+          "side": -1,
+          "entry": 3711.10009765625,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797213600,
+          "side": -1,
+          "entry": 3733.60009765625,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797260400,
+          "side": -1,
+          "entry": 3704.89990234375,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797379200,
+          "side": -1,
+          "entry": 3716.199951171875,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797519600,
+          "side": -1,
+          "entry": 3686.60009765625,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797822000,
+          "side": -1,
+          "entry": 3668.89990234375,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1797958800,
+          "side": -1,
+          "entry": 3612.5,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025,
+          "recalculated": true
         }
       ],
-      "last_reason": "Aguardando setup H1 com candle fechado",
+      "last_reason": "Sem entrada: lacuna entre candles",
       "diagnostics": {
-        "no_setup": 221,
-        "gap": 15,
-        "cooldown": 16,
-        "in_position": 162,
-        "entered": 17,
-        "exited": 17,
+        "no_setup": 381,
+        "gap": 28,
+        "cooldown": 30,
+        "in_position": 391,
+        "entered": 32,
+        "exited": 32,
         "invalid": 0
       },
-      "last_exit_ts": 1795626000
+      "last_exit_ts": 1798059600
     },
     "US500:ema20_retest": {
       "equity": 1005.425340617485,

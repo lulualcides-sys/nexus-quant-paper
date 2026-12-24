@@ -5,8 +5,18 @@
   "paper_only": true,
   "books": {
     "rsi_trend": {
-      "equity": 5033.088322332737,
-      "position": null,
+      "equity": 4955.928814964102,
+      "position": {
+        "side": -1,
+        "entry": 3757.5,
+        "start": 1796918400,
+        "i": 1189,
+        "held_bars": 46,
+        "qty": 0.34339125673830606,
+        "stop": 3865.7423194617245,
+        "target": 3568.0759409419825,
+        "recalculated": true
+      },
       "closed": [
         {
           "entry_ts": 1793260800,
@@ -46,14 +56,45 @@
           "exit": 3719.800049,
           "net_usd": -56.01145,
           "cost_usd": 0.92931,
+          "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1796184000,
+          "exit_ts": 1796270400,
+          "side": -1,
+          "entry": 3611.899902,
+          "exit": 3706.480331,
+          "net_usd": -38.77046,
+          "cost_usd": 1.0223,
           "exit_type": "STOP",
-          "reconciled_from_feed_gap": true
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796371200,
+          "exit_ts": 1796385600,
+          "side": -1,
+          "entry": 3654.100098,
+          "exit": 3758.406699,
+          "net_usd": -38.38905,
+          "cost_usd": 0.93166,
+          "exit_type": "STOP",
+          "recalculated": true
         }
       ]
     },
     "channel20": {
       "equity": 5050.104481317034,
-      "position": null,
+      "position": {
+        "side": -1,
+        "entry": 3687.5,
+        "start": 1796947200,
+        "i": 1190,
+        "held_bars": 45,
+        "qty": 0.3425915125386268,
+        "stop": 3798.0566898876614,
+        "target": 3494.025792696593,
+        "recalculated": true
+      },
       "closed": [
         {
           "entry_ts": 1793347200,
@@ -98,8 +139,18 @@
       ]
     },
     "pullback20": {
-      "equity": 5129.050022889384,
-      "position": null,
+      "equity": 5050.493801251973,
+      "position": {
+        "side": -1,
+        "entry": 3757.5,
+        "start": 1796918400,
+        "i": 1189,
+        "held_bars": 46,
+        "qty": 0.3499435682619873,
+        "stop": 3865.7423194617245,
+        "target": 3568.0759409419825,
+        "recalculated": true
+      },
       "closed": [
         {
           "entry_ts": 1793246400,
@@ -120,11 +171,33 @@
           "net_usd": 65.12781,
           "cost_usd": 1.33617,
           "exit_type": "TARGET"
+        },
+        {
+          "entry_ts": 1796140800,
+          "exit_ts": 1796284800,
+          "side": -1,
+          "entry": 3630.300049,
+          "exit": 3732.840843,
+          "net_usd": -39.43467,
+          "cost_usd": 0.96679,
+          "exit_type": "STOP",
+          "recalculated": true
+        },
+        {
+          "entry_ts": 1796371200,
+          "exit_ts": 1796385600,
+          "side": -1,
+          "entry": 3654.100098,
+          "exit": 3758.406699,
+          "net_usd": -39.12156,
+          "cost_usd": 0.94944,
+          "exit_type": "STOP",
+          "recalculated": true
         }
       ]
     },
     "momentum100": {
-      "equity": 5128.867838261718,
+      "equity": 5195.199765721877,
       "position": null,
       "closed": [
         {
@@ -146,12 +219,33 @@
           "net_usd": 64.94563,
           "cost_usd": 1.51835,
           "exit_type": "TARGET"
+        },
+        {
+          "entry_ts": 1796313600,
+          "exit_ts": 1797926400,
+          "side": -1,
+          "entry": 3774.699951,
+          "exit": 3598.246331,
+          "net_usd": 66.33193,
+          "cost_usd": 0.98446,
+          "exit_type": "TARGET",
+          "recalculated": true
         }
       ]
     },
     "channel55": {
       "equity": 5050.472856354609,
-      "position": null,
+      "position": {
+        "side": -1,
+        "entry": 3628.699951171875,
+        "start": 1797912000,
+        "i": 1226,
+        "held_bars": 9,
+        "qty": 0.6658384437769747,
+        "stop": 3685.588445335404,
+        "target": 3529.1450863856994,
+        "recalculated": true
+      },
       "closed": [
         {
           "entry_ts": 1793347200,
