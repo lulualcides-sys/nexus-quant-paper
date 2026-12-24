@@ -113,6 +113,11 @@ def digest(day, gold, lev, now, h1=None, momentum=None):
     if open_lines:
         out += ["", "<b>📍 POSIÇÕES ABERTAS</b>", *open_lines]
 
+    everything = [b for _, _, books, _ in groups if books for b in books]
+    redone = sum(bool(t.get("recalculated")) for b in everything for t in b.get("closed", []))
+    if redone:
+        out += ["", f"♻️ Acumulado inclui {redone} operações do período parado, recalculadas depois."]
+
     out += ["", f"🕒 Último candle ouro H4: {_when(min(gold['h4_watermark'], lev['h4_watermark']))}"
                 " (snapshot, sem preço ao vivo)."]
     return "\n".join(out)
