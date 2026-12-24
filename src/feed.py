@@ -74,10 +74,13 @@ def get_bars(asset, now=None):
                 url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
             with urllib.request.urlopen(request, timeout=20) as response:
                 bars = parse_yahoo(json.load(response), now)
+            # Yahoo pode anexar um "retrato" fora da hora cheia (ex.: fechamento
+            # antecipado em feriado). Não é candle H1; descartar em vez de rejeitar a série.
+            bars = [b for b in bars if b["time"] % 3600 == 0]
             validate_bars(bars, now=now, interval=3600, min_bars=245,
                           max_age=12 * 3600, continuous=False)
             return bars
         except Exception as err:
-            errors.append(host + ": " + type(err).__name__)
+            errors.append(host + ": " + type(err).__name__ + " " + str(err)[:90])
     raise RuntimeError("%s: Yahoo indisponivel ou invalido; sem atualizar sinais (%s)" %
                        (asset.name, "; ".join(errors)))

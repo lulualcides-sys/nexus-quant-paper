@@ -11,7 +11,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from .daily_digest import digest
+from .compact_digest import digest
 from .runner import telegram
 
 TZ = ZoneInfo("America/Sao_Paulo")
@@ -45,25 +45,14 @@ def compose(day: str, root: Path = ROOT, now: int | None = None) -> str:
     lev = read_paper(root, "leveraged_gold_v1.json")
     if len(gold.get("books", {})) != 5 or len(lev.get("books", {})) != 5:
         raise RuntimeError("Fechamento exige 5+5 livros originais completos")
-    mtf = read_paper(root, "bb20_mtf_usdcad_v1.json", optional=True)
     h1 = read_paper(root, "experimental_h1_v1.json", optional=True)
     momentum = read_paper(root, "momentum60_shadow_v1.json", optional=True)
-    message = digest(
-        day, gold, lev, datasets=None, unavailable=None,
-        mtf=mtf, mtf_error="snapshot M15 ausente" if mtf is None else None,
-        shadow=h1, momentum60=momentum, planned_robots=27,
-    )
     w_gold, w_lev = gold.get("h4_watermark"), lev.get("h4_watermark")
     if (not isinstance(w_gold, int) or not isinstance(w_lev, int)
             or w_gold <= 0 or w_lev <= 0):
         raise RuntimeError("Watermark H4 de ouro não verificável")
-    # Não mascarar divergência entre os livros nem cotação desatualizada.
-    stamp = datetime.fromtimestamp(min(w_gold, w_lev), timezone.utc).astimezone(TZ)
-    message += ("\n🕒 Último candle ouro H4 no estado: "
-                + stamp.strftime("%d/%m %H:%M") + " BRT (snapshot, sem preço ao vivo).")
     reference_now = int(now if now is not None else datetime.now(timezone.utc).timestamp())
-    if reference_now - min(w_gold, w_lev) > 12 * 3600:
-        message += "\n⚠️ Dados H4 antigos: nenhuma entrada nova foi presumida após o último candle."
+    message = digest(day, gold, lev, reference_now, h1=h1, momentum=momentum)
     if w_gold != w_lev:
         message += "\n⚠️ Livros H4 com horários diferentes; resultados preservados sem reconciliação artificial."
     if len(message) > 4000:

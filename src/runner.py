@@ -77,7 +77,8 @@ def run(mode="scan",*,statefile=STATE,reports=REPORTS,fetch=get_bars,send=telegr
         return bb_book
     state=json.loads(statefile.read_text(encoding="utf-8")) if statefile.exists() else empty_state()
     datasets={};failed=[]
-    for key,asset in MARKETS.items():
+    # Somente ouro: os demais mercados e o USD/CAD foram desligados (estado preservado).
+    for key,asset in ((k,a) for k,a in MARKETS.items() if k=="XAUUSD"):
         try:
             bars=fetch(asset,now)
             datasets[key]=bars
@@ -89,11 +90,18 @@ def run(mode="scan",*,statefile=STATE,reports=REPORTS,fetch=get_bars,send=telegr
                 failed.append(f"{key} H1: {error}")
         except Exception as error:
             failed.append(key)
-    if "XAUUSD" not in datasets:
+            print(f"::warning::{key} sem dados: {str(error)[:250]}")
+    gold_ok="XAUUSD" in datasets
+    if not gold_ok and mode=="report":
         raise RuntimeError("Sem candles verificados do ouro; os 10 robôs não serão atualizados.")
 
-    gold_book=process_gold(datasets["XAUUSD"])
-    leveraged_book=process_leveraged(datasets["XAUUSD"])
+    gold_book=leveraged_book=None
+    if gold_ok:
+        gold_book=process_gold(datasets["XAUUSD"])
+        leveraged_book=process_leveraged(datasets["XAUUSD"])
+    else:
+        # Falha do ouro não pode congelar os demais robôs.
+        print("::warning::Sem candles do ouro: 10 robôs de ouro não atualizados; demais seguem.")
 
     # Isolated, experimental forward-only book; never impacts the 26 existing
     # models, their risk, balances, or their daily reporting if unavailable.
