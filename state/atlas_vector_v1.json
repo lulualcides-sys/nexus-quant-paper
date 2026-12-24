@@ -8,7 +8,7 @@
   "validated": false,
   "signal_model": "independent_sweep_wick_relative_volume_v1",
   "source": "Yahoo GC=F proxy, not FBS or B3 broker executions",
-  "h4_watermark": 1798041600,
+  "h4_watermark": 1798070400,
   "equity": 4960.744975374663,
   "pending": null,
   "position": {
@@ -19,7 +19,7 @@
     "stop": 3529.39990234375,
     "target": 3692.89990234375,
     "qty": 0.455114217924281,
-    "held_bars": 5,
+    "held_bars": 6,
     "recalculated": true
   },
   "entries": [

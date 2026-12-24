@@ -2,7 +2,7 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1798074000,
+  "watermark_m15": 1798101000,
   "equity": 981.848399670118,
   "position": {
     "side": -1,
@@ -10,11 +10,11 @@
     "entry_ts": 1798061400,
     "entry_rule": "bb20_m15_sma20_touch_h1_ema50_trend_v3",
     "qty_usd": 981.848399670118,
-    "stop": 1.4373520837774652,
+    "stop": 1.436752103423156,
     "initial_r": 0.0019520746221917277,
-    "best_close": 1.4354000091552734,
+    "best_close": 1.4348000288009644,
     "stop_policy": "close_trailing_no_tp_v1",
-    "stop_updates": 4,
+    "stop_updates": 8,
     "green_protected": false,
     "target": null,
     "confirm_h1": 1798056000

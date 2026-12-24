@@ -5,7 +5,7 @@
   "market": "XAUUSD",
   "strategy": "momentum60_lab",
   "source": "Yahoo GC=F proxy, no FBS fills",
-  "h4_watermark": 1798041600,
+  "h4_watermark": 1798070400,
   "equity": 5082.403335244207,
   "position": {
     "side": -1,
@@ -14,7 +14,7 @@
     "qty": 0.6405630564083619,
     "stop": 3720.107158878387,
     "target": 3556.46274051751,
-    "held_bars": 12,
+    "held_bars": 13,
     "recalculated": true
   },
   "entries": [

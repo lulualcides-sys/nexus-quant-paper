@@ -6,7 +6,7 @@
   "watermarks": {
     "EURUSD": 1795690800,
     "USDJPY": 1795690800,
-    "XAUUSD": 1798070400,
+    "XAUUSD": 1798084800,
     "US500": 1795665600,
     "XTIUSD": 1795665600
   },
@@ -2416,7 +2416,7 @@
       ],
       "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 403,
+        "no_setup": 407,
         "gap": 27,
         "cooldown": 33,
         "in_position": 368,
@@ -3087,7 +3087,7 @@
       ],
       "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 422,
+        "no_setup": 426,
         "gap": 25,
         "cooldown": 36,
         "in_position": 350,
@@ -3680,7 +3680,7 @@
       ],
       "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 382,
+        "no_setup": 386,
         "gap": 28,
         "cooldown": 30,
         "in_position": 391,
