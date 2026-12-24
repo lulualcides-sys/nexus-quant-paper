@@ -8,7 +8,8 @@ from pathlib import Path
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from src.strategies import make_indicators
-from research.screen_v2 import aggregate_hourly_to_h4,sign,CAPITAL,ATR_STOP,ATR_TARGET,MAX_HOLD
+from src.h4 import aggregate_hourly_to_h4
+from research.screen_v2 import sign,CAPITAL,ATR_STOP,ATR_TARGET,MAX_HOLD
 from research.backtest_year import COST_BPS
 from src.news_guard import entry_permission
 

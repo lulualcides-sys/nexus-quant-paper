@@ -10,7 +10,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from src.strategies import make_indicators
 from src.gold_forward import day_of
-from research.screen_v2 import aggregate_hourly_to_h4, sign
+from src.h4 import aggregate_hourly_to_h4
+from research.screen_v2 import sign
 from research.backtest_year import COST_BPS
 from src.green_stop import MODES, check_mode, update_after_close
 from src.news_guard import entry_permission

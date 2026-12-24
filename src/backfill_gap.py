@@ -12,7 +12,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-from research.screen_v2 import aggregate_hourly_to_h4
+from src.h4 import aggregate_hourly_to_h4
 
 from . import atlas_vector, experimental_h1, gold_forward, leveraged_gold, momentum60_shadow
 from .compact_digest import _when

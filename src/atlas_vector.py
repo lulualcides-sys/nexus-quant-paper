@@ -35,10 +35,12 @@ def aggregate_h4(hourly):
         ts = int(bar["time"])
         buckets[(ts // 14400) * 14400].append(bar)
     output = []
+    newest = max(buckets, default=0)
     for ts in sorted(buckets):
         group = sorted(buckets[ts], key=lambda r: r["time"])
-        if len(group) != 4 or [int(x["time"]) for x in group] != [ts + k * 3600 for k in range(4)]:
-            continue
+        hours = [int(x["time"]) for x in group]
+        if len(set(hours)) != len(hours) or (ts == newest and ts + 3 * 3600 not in hours):
+            continue  # duplicado ou ainda em formação
         o, h, l, c = group[0]["open"], max(x["high"] for x in group), min(x["low"] for x in group), group[-1]["close"]
         if not all(isfinite(float(v)) and v > 0 for v in (o, h, l, c)) or l > min(o, c) or h < max(o, c):
             raise ValueError("ATLAS: OHLC inválido")

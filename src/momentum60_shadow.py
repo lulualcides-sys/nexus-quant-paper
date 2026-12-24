@@ -9,7 +9,7 @@ import json
 from math import isfinite
 from pathlib import Path
 
-from research.screen_v2 import aggregate_hourly_to_h4
+from src.h4 import aggregate_hourly_to_h4
 from research.backtest_year import COST_BPS
 from research.entry_frequency_lab import candidate_signal
 from src.gold_forward import day_of

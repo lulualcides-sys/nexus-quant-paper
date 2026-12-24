@@ -9,7 +9,8 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from math import isfinite
 
-from research.screen_v2 import aggregate_hourly_to_h4, sign
+from src.h4 import aggregate_hourly_to_h4
+from research.screen_v2 import sign
 from src.strategies import make_indicators
 from src.gold_forward import STUDY, DISPLAY
 from src.leveraged_gold import CONFIG, DAILY_ENTRY_LOSS_LIMIT
