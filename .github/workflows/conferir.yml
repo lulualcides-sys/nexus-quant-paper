@@ -1,0 +1,22 @@
+name: Conferencia (somente leitura)
+on:
+  push:
+    branches: ['claude/conferencia-*']
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p "$RUNNER_TEMP/old"
+          for f in selected_gold_v2 leveraged_gold_v1 momentum60_shadow_v1 atlas_vector_v1 experimental_h1_v1; do
+            git show "284557a:state/$f.json" > "$RUNNER_TEMP/old/$f.json"
+          done
+          PYTHONPATH=. python tools/conferir.py "$RUNNER_TEMP/old"
