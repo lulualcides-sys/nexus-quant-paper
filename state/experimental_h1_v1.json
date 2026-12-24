@@ -6,7 +6,7 @@
   "watermarks": {
     "EURUSD": 1795690800,
     "USDJPY": 1795690800,
-    "XAUUSD": 1798110000,
+    "XAUUSD": 1798131600,
     "US500": 1795665600,
     "XTIUSD": 1795665600
   },
@@ -2454,7 +2454,7 @@
       ],
       "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 429,
+        "no_setup": 435,
         "gap": 25,
         "cooldown": 35,
         "in_position": 388,
@@ -2465,19 +2465,8 @@
       "last_exit_ts": 1798077600
     },
     "XAUUSD:channel10": {
-      "equity": 1011.8711651262246,
-      "position": {
-        "side": 1,
-        "entry": 3635.135,
-        "start": 1798084800,
-        "qty": 0.12669709173641727,
-        "stop": 3640.0151939493235,
-        "initial_r": 19.966345542313988,
-        "best_close": 3656.825,
-        "stop_updates": 4,
-        "held_bars": 8,
-        "recalculated": true
-      },
+      "equity": 1012.1668623766818,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793365200,
@@ -2858,6 +2847,16 @@
           "cost_usd": 0.30288,
           "exit_type": "STOP",
           "recalculated": true
+        },
+        {
+          "entry_ts": 1798084800,
+          "exit_ts": 1798113600,
+          "side": 1,
+          "entry": 3635.135,
+          "exit": 3640.0151939,
+          "net_usd": 0.2957,
+          "cost_usd": 0.32261,
+          "exit_type": "STOP"
         }
       ],
       "entries": [
@@ -3142,21 +3141,31 @@
           "recalculated": true
         }
       ],
-      "last_reason": "Posição virtual aberta; stop acompanhado",
+      "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 467,
+        "no_setup": 471,
         "gap": 26,
-        "cooldown": 36,
-        "in_position": 350,
+        "cooldown": 37,
+        "in_position": 351,
         "entered": 37,
-        "exited": 36,
+        "exited": 37,
         "invalid": 0
       },
-      "last_exit_ts": 1798045200
+      "last_exit_ts": 1798113600
     },
     "XAUUSD:rsi50": {
       "equity": 996.5745238972423,
-      "position": null,
+      "position": {
+        "side": 1,
+        "entry": 3643.565,
+        "start": 1798120800,
+        "qty": 0.1492131295966363,
+        "stop": 3626.8678345663807,
+        "initial_r": 16.697165433619258,
+        "best_close": 3643.565,
+        "stop_updates": 0,
+        "held_bars": 4
+      },
       "closed": [
         {
           "entry_ts": 1793602800,
@@ -3809,15 +3818,22 @@
           "reason": "rsi50",
           "risk_fraction": 0.0025,
           "recalculated": true
+        },
+        {
+          "entry_ts": 1798120800,
+          "side": 1,
+          "entry": 3643.565,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025
         }
       ],
-      "last_reason": "Aguardando setup H1 com candle fechado",
+      "last_reason": "Posição virtual aberta; stop acompanhado",
       "diagnostics": {
-        "no_setup": 399,
+        "no_setup": 401,
         "gap": 26,
         "cooldown": 35,
-        "in_position": 417,
-        "entered": 36,
+        "in_position": 421,
+        "entered": 37,
         "exited": 36,
         "invalid": 0
       },

@@ -9133,17 +9133,29 @@
           "asset": "XAUUSD",
           "atr": 11.752158500520327,
           "close": 3646.765,
-          "directional_move_atr": null,
-          "eval": null,
-          "evaluated_at": null,
+          "directional_move_atr": 1.1717,
+          "eval": "favoravel",
+          "evaluated_at": 1798128000,
           "id": "XAUUSD:reversal_ai:1798106400",
           "side": -1,
           "strategy": "reversal_ai",
           "ts": 1798106400
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 11.917217654167821,
+          "close": 3634.375,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:pullback_master:1798124400",
+          "side": -1,
+          "strategy": "pullback_master",
+          "ts": 1798124400
         }
       ],
       "source": "GC=F",
-      "watermark": 1798110000
+      "watermark": 1798131600
     },
     "XTIUSD": {
       "signals": [

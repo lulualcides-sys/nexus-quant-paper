@@ -2,9 +2,23 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1798128000,
+  "watermark_m15": 1798137000,
   "equity": 981.7171199589606,
-  "position": null,
+  "position": {
+    "side": -1,
+    "entry": 1.4341800212860107,
+    "entry_ts": 1798129800,
+    "entry_rule": "bb20_m15_sma20_touch_h1_ema50_trend_v3",
+    "qty_usd": 981.7171199589606,
+    "stop": 1.4361846704280534,
+    "initial_r": 0.0025046129024186856,
+    "best_close": 1.4336800575256348,
+    "stop_policy": "close_trailing_no_tp_v1",
+    "stop_updates": 2,
+    "green_protected": false,
+    "target": null,
+    "confirm_h1": 1798124400
+  },
   "closed": [
     {
       "entry_ts": 1793070900,
@@ -799,6 +813,6 @@
       "final_stop": 1.436752103423156
     }
   ],
-  "last_entry_h1": 1798056000,
-  "last_reason": "Aguardando toque e retorno na SMA20 do M15"
+  "last_entry_h1": 1798124400,
+  "last_reason": "Stop móvel desceu"
 }
