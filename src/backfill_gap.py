@@ -9,27 +9,36 @@ from __future__ import annotations
 import argparse
 import json
 import time
-import urllib.request
 from pathlib import Path
 
 from src.h4 import aggregate_hourly_to_h4
 
 from . import atlas_vector, experimental_h1, gold_forward, leveraged_gold, momentum60_shadow
+from . import spot_feed
 from .compact_digest import _when
-from .feed import parse_yahoo
-from .market_quality import validate_bars
 
 MARKER = Path("reports/backfill/ouro.txt")
-URL = "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=60m&range=1y"
 MODULES = (gold_forward, leveraged_gold, momentum60_shadow, atlas_vector, experimental_h1)
 
 
 def fetch(now):
-    request = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(request, timeout=40) as response:
-        bars = [b for b in parse_yahoo(json.load(response), now) if b["time"] % 3600 == 0]
-    validate_bars(bars, now=now, max_age=12 * 3600)
+    """XAUUSD spot; monta o cache completo na primeira vez."""
+    bars = spot_feed.load(now, budget=1500)
+    if now - bars[-1]["time"] > 6 * 3600:
+        raise ValueError("Download incompleto do XAUUSD; rodar de novo")
     return bars
+
+
+def rebase(position, opens):
+    """Posição aberta antes da troca de fonte: mesma operação em preço spot.
+
+    Desloca entrada, stop e alvo pela diferença (spot - futuro) na hora da entrada.
+    """
+    start = position.get("start", position.get("entry_ts"))
+    basis = opens[start] - position["entry"]
+    for key in ("entry", "stop", "target", "best_close"):
+        if position.get(key) is not None:
+            position[key] += basis
 
 
 def _books(module, state):
@@ -61,6 +70,13 @@ def replay(old, root, hourly):
         times = [b["time"] for b in hourly] if module is experimental_h1 else h4_times
         if mark not in times or times.index(mark) < 250:
             raise ValueError(f"{module.FILE.name}: histórico não cobre a parada")
+        opens = {b["time"]: b["open"] for b in
+                 (hourly if module is experimental_h1 else aggregate_hourly_to_h4(hourly))}
+        for _, book, _ in _books(module, state):
+            if book.get("position"):
+                rebase(book["position"], opens)
+        if module is atlas_vector:
+            state["pending"] = None
         if module is experimental_h1:
             state = module.update(state, {"XAUUSD": hourly})
         else:
@@ -91,7 +107,7 @@ def replay(old, root, hourly):
     for path, state in results.items():
         (Path(root) / path).write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n",
                                        encoding="utf-8")
-    head = ("OURO — PERÍODO PARADO, RECALCULADO DEPOIS (virtual, não acompanhado ao vivo)\n"
+    head = ("XAUUSD SPOT — PERÍODO PARADO, RECALCULADO DEPOIS (virtual, não acompanhado ao vivo)\n"
             f"Operações encerradas: {count} | resultado: US$ {total:+.2f}")
     report = head + "\n" + "\n".join(lines) + "\n"
     (Path(root) / MARKER).parent.mkdir(parents=True, exist_ok=True)

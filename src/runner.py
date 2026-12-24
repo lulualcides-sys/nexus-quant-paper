@@ -4,7 +4,8 @@ import argparse,json,os,sys,urllib.request
 from html import escape
 from datetime import datetime,timezone
 from pathlib import Path
-from .feed import MARKETS,get_bars
+from .feed import MARKETS
+from .spot_feed import get_bars
 from .monitor import empty_state,scan_market,report,date_local
 from .private_chat import load_chat, save_chat
 from .gold_forward import process as process_gold

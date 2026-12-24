@@ -119,5 +119,5 @@ def digest(day, gold, lev, now, h1=None, momentum=None):
         out += ["", f"♻️ Acumulado inclui {redone} operações do período parado, recalculadas depois."]
 
     out += ["", f"🕒 Último candle ouro H4: {_when(min(gold['h4_watermark'], lev['h4_watermark']))}"
-                " (snapshot, sem preço ao vivo)."]
+                " XAUUSD spot (snapshot, sem preço ao vivo)."]
     return "\n".join(out)
