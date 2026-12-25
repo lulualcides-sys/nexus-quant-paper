@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798174800,
-    "ETHUSDT": 1798174800
+    "BTCUSDT": 1798207200,
+    "ETHUSDT": 1798207200
   },
   "books": {
     "BTCUSDT:ema_pullback": {
@@ -47,7 +47,7 @@
       "last_reason": "Sem toque/retorno à EMA20"
     },
     "BTCUSDT:channel20": {
-      "equity": 1008.0998808519898,
+      "equity": 1002.2192124425793,
       "position": null,
       "closed": [
         {
@@ -59,23 +59,24 @@
           "cost_usdt": 1.3125,
           "net_usd": 8.0999,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798192800,
+          "exit_ts": 1798203600,
+          "entry": 50400.177495,
+          "exit": 49626.316014,
+          "qty": 0.00672932,
+          "cost_usdt": 1.0097,
+          "net_usd": -5.8807,
+          "exit_type": "STOP"
         }
       ],
-      "entries": 1,
+      "entries": 2,
       "last_reason": "Sem rompimento do canal de 20 candles"
     },
     "ETHUSDT:ema_pullback": {
-      "equity": 994.3800541472131,
-      "position": {
-        "entry": 1558.0686449999998,
-        "start": 1798153200,
-        "qty": 0.17593647955752217,
-        "stop": 1529.809012414192,
-        "initial_r": 28.25963258580782,
-        "best_close": 1574.13,
-        "held": 7,
-        "slip_cost": 0.1369920601250439
-      },
+      "equity": 997.9134372303379,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1797714000,
@@ -106,10 +107,20 @@
           "cost_usdt": 0.912,
           "net_usd": 5.9847,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798153200,
+          "exit_ts": 1798203600,
+          "entry": 1558.068645,
+          "exit": 1581.291293,
+          "qty": 0.17593648,
+          "cost_usdt": 0.8285,
+          "net_usd": 3.5334,
+          "exit_type": "STOP"
         }
       ],
       "entries": 4,
-      "last_reason": "Entrada virtual COMPRA (sem ordem)"
+      "last_reason": "Sem toque/retorno à EMA20"
     },
     "ETHUSDT:channel20": {
       "equity": 1000.3574103304669,
