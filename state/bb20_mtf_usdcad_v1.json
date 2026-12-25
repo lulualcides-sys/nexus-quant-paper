@@ -2,7 +2,7 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1798156800,
+  "watermark_m15": 1798164900,
   "equity": 981.7171199589606,
   "position": {
     "side": -1,
@@ -10,11 +10,11 @@
     "entry_ts": 1798129800,
     "entry_rule": "bb20_m15_sma20_touch_h1_ema50_trend_v3",
     "qty_usd": 981.7171199589606,
-    "stop": 1.4361846704280534,
+    "stop": 1.4353646297252336,
     "initial_r": 0.0025046129024186856,
-    "best_close": 1.4336800575256348,
+    "best_close": 1.432860016822815,
     "stop_policy": "close_trailing_no_tp_v1",
-    "stop_updates": 2,
+    "stop_updates": 3,
     "green_protected": false,
     "target": null,
     "confirm_h1": 1798124400
@@ -814,5 +814,5 @@
     }
   ],
   "last_entry_h1": 1798124400,
-  "last_reason": "Lacuna M15 identificada; candle ausente não será inventado"
+  "last_reason": "Stop móvel desceu"
 }
