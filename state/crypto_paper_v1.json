@@ -4,13 +4,22 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798264800,
-    "ETHUSDT": 1798264800
+    "BTCUSDT": 1798293600,
+    "ETHUSDT": 1798293600
   },
   "books": {
     "BTCUSDT:ema_pullback": {
       "equity": 995.6065908711416,
-      "position": null,
+      "position": {
+        "entry": 49414.214759999995,
+        "start": 1798282800,
+        "qty": 0.007571831969269873,
+        "stop": 48756.77373719878,
+        "initial_r": 657.441022801213,
+        "best_close": 49456.28,
+        "held": 4,
+        "slip_cost": 0.1869845732414355
+      },
       "closed": [
         {
           "entry_ts": 1797775200,
@@ -53,8 +62,8 @@
           "exit_type": "STOP"
         }
       ],
-      "entries": 4,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "entries": 5,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "BTCUSDT:channel20": {
       "equity": 1002.2192124425793,
@@ -82,11 +91,20 @@
         }
       ],
       "entries": 2,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "last_reason": "Sem rompimento do canal de 20 candles"
     },
     "ETHUSDT:ema_pullback": {
       "equity": 991.9659800436568,
-      "position": null,
+      "position": {
+        "entry": 1575.76749,
+        "start": 1798282800,
+        "qty": 0.2431218026957893,
+        "stop": 1555.3668930760607,
+        "initial_r": 20.400596923939247,
+        "best_close": 1578.64,
+        "held": 4,
+        "slip_cost": 0.19145598840489114
+      },
       "closed": [
         {
           "entry_ts": 1797714000,
@@ -139,8 +157,8 @@
           "exit_type": "STOP"
         }
       ],
-      "entries": 5,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "entries": 6,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "ETHUSDT:channel20": {
       "equity": 1000.3574103304669,
@@ -178,7 +196,7 @@
         }
       ],
       "entries": 3,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "last_reason": "Sem rompimento do canal de 20 candles"
     }
   },
   "unavailable": []
