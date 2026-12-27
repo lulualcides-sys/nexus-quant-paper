@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798390800,
-    "ETHUSDT": 1798390800
+    "BTCUSDT": 1798408800,
+    "ETHUSDT": 1798408800
   },
   "books": {
     "BTCUSDT:ema_pullback": {
@@ -74,7 +74,7 @@
         }
       ],
       "entries": 6,
-      "last_reason": "Sem toque/retorno à EMA20"
+      "last_reason": "Sem recuperação da EMA20"
     },
     "BTCUSDT:channel20": {
       "equity": 995.6810936630662,
@@ -180,10 +180,10 @@
         }
       ],
       "entries": 6,
-      "last_reason": "Sem toque/retorno à EMA20"
+      "last_reason": "Sem recuperação da EMA20"
     },
     "ETHUSDT:channel20": {
-      "equity": 993.9966018555165,
+      "equity": 988.0860722185057,
       "position": null,
       "closed": [
         {
@@ -225,9 +225,19 @@
           "cost_usdt": 1.6322,
           "net_usd": -6.3608,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798394400,
+          "exit_ts": 1798401600,
+          "entry": 1610.62491,
+          "exit": 1588.724705,
+          "qty": 0.23548344,
+          "cost_usdt": 1.1301,
+          "net_usd": -5.9105,
+          "exit_type": "STOP"
         }
       ],
-      "entries": 4,
+      "entries": 5,
       "last_reason": "Sem rompimento do canal de 20 candles"
     }
   },
