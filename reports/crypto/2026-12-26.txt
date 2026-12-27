@@ -1,0 +1,20 @@
+<b>🪙 NEXUS CRIPTO | 26/12/2026</b>
+<i>4 robôs H1 • BTC/ETH SPOT • SOMENTE SIMULACAO</i>
+
+<b>📊 RESUMO</b>
+Hoje: <b>USDT -11.96</b> · Acumulado: <b>USDT -9.85</b>
+Entradas acumuladas: 16 · Fechamentos hoje: 2
+Vitórias/derrotas: 5/9 · Posições abertas: 2
+
+<b>BTC/USDT</b>
+<i>Última vela H1: 26/12 21:00 BRT</i>
+• <b>Retorno à EMA20</b>: hoje -6.01 · total -4.39 USDT · aberta
+• <b>Rompimento Canal 20</b>: hoje +0.00 · total +2.22 USDT · livre
+
+<b>ETH/USDT</b>
+<i>Última vela H1: 26/12 21:00 BRT</i>
+• <b>Retorno à EMA20</b>: hoje -5.95 · total -8.03 USDT · aberta
+• <b>Rompimento Canal 20</b>: hoje +0.00 · total +0.36 USDT · livre
+
+<i>Risco planejado 0,5%/entrada, sem alavancagem. P&L virtual após custos estimados.</i>
+<i>Nenhuma ordem enviada à Binance ou FBS; não há lucro garantido.</i>
