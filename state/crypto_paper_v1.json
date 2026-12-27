@@ -4,13 +4,22 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798347600,
-    "ETHUSDT": 1798347600
+    "BTCUSDT": 1798372800,
+    "ETHUSDT": 1798372800
   },
   "books": {
     "BTCUSDT:ema_pullback": {
       "equity": 993.0488730533395,
-      "position": null,
+      "position": {
+        "entry": 49359.18725999999,
+        "start": 1798354800,
+        "qty": 0.01391708904719436,
+        "stop": 49430.9518255979,
+        "initial_r": 356.77319793162314,
+        "best_close": 50017.82,
+        "held": 6,
+        "slip_cost": 0.34329645397022196
+      },
       "closed": [
         {
           "entry_ts": 1797775200,
@@ -63,12 +72,21 @@
           "exit_type": "TIME/TREND"
         }
       ],
-      "entries": 5,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "entries": 6,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "BTCUSDT:channel20": {
       "equity": 1002.2192124425793,
-      "position": null,
+      "position": {
+        "entry": 49793.70441,
+        "start": 1798362000,
+        "qty": 0.012329621527834466,
+        "stop": 49387.27700662024,
+        "initial_r": 406.42740337975556,
+        "best_close": 50017.82,
+        "held": 4,
+        "slip_cost": 0.3068153572434439
+      },
       "closed": [
         {
           "entry_ts": 1798092000,
@@ -91,8 +109,8 @@
           "exit_type": "STOP"
         }
       ],
-      "entries": 2,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "entries": 3,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "ETHUSDT:ema_pullback": {
       "equity": 991.9659800436568,
@@ -100,10 +118,10 @@
         "entry": 1575.76749,
         "start": 1798282800,
         "qty": 0.2431218026957893,
-        "stop": 1555.3668930760607,
+        "stop": 1581.6223665510033,
         "initial_r": 20.400596923939247,
-        "best_close": 1583.11,
-        "held": 19,
+        "best_close": 1599.51,
+        "held": 26,
         "slip_cost": 0.19145598840489114
       },
       "closed": [
@@ -163,7 +181,16 @@
     },
     "ETHUSDT:channel20": {
       "equity": 1000.3574103304669,
-      "position": null,
+      "position": {
+        "entry": 1600.29975,
+        "start": 1798362000,
+        "qty": 0.3416347373607978,
+        "stop": 1585.6590050620225,
+        "initial_r": 14.640744937977388,
+        "best_close": 1600.29975,
+        "held": 4,
+        "slip_cost": 0.2732223812042651
+      },
       "closed": [
         {
           "entry_ts": 1797631200,
@@ -196,8 +223,8 @@
           "exit_type": "STOP"
         }
       ],
-      "entries": 3,
-      "last_reason": "Sem rompimento do canal de 20 candles"
+      "entries": 4,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     }
   },
   "unavailable": []
