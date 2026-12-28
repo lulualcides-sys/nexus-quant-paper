@@ -2,7 +2,7 @@
   "schema": 1,
   "paper_only": true,
   "type": "leveraged-research",
-  "h4_watermark": 1798401600,
+  "h4_watermark": 1798416000,
   "books": {
     "lev_channel20": {
       "equity": 5603.001794354432,
@@ -286,13 +286,13 @@
         "entry": 3634.435,
         "start": 1798128000,
         "qty": 2.783641288170012,
-        "stop": 3661.6932625,
+        "stop": 3612.7032625,
         "entry_risk": 27.2582625,
         "mode": "green_runner",
-        "green_protected": false,
-        "peak_favorable": 12.210000000000036,
+        "green_protected": true,
+        "peak_favorable": 48.98999999999978,
         "target": null,
-        "held_bars": 2,
+        "held_bars": 3,
         "borrowed": 5058.481662585089,
         "notional_leverage": 2.0
       },

@@ -6,7 +6,7 @@
   "watermarks": {
     "EURUSD": 1795690800,
     "USDJPY": 1795690800,
-    "XAUUSD": 1798412400,
+    "XAUUSD": 1798434000,
     "US500": 1795665600,
     "XTIUSD": 1795665600
   },
@@ -1792,7 +1792,7 @@
       "last_exit_ts": 1795622400
     },
     "XAUUSD:ema20_retest": {
-      "equity": 985.0071909978398,
+      "equity": 982.230525782757,
       "position": null,
       "closed": [
         {
@@ -2175,6 +2175,16 @@
           "cost_usd": 0.23507,
           "exit_type": "STOP",
           "recalculated": true
+        },
+        {
+          "entry_ts": 1798419600,
+          "exit_ts": 1798419600,
+          "side": 1,
+          "entry": 3634.648,
+          "exit": 3614.758829,
+          "net_usd": -2.77667,
+          "cost_usd": 0.31415,
+          "exit_type": "STOP"
         }
       ],
       "entries": [
@@ -2450,19 +2460,26 @@
           "reason": "ema20_retest",
           "risk_fraction": 0.0025,
           "recalculated": true
+        },
+        {
+          "entry_ts": 1798419600,
+          "side": 1,
+          "entry": 3634.648,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025
         }
       ],
-      "last_reason": "Sem entrada: lacuna entre candles",
+      "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 436,
+        "no_setup": 440,
         "gap": 26,
-        "cooldown": 35,
-        "in_position": 388,
-        "entered": 36,
-        "exited": 36,
+        "cooldown": 36,
+        "in_position": 389,
+        "entered": 37,
+        "exited": 37,
         "invalid": 0
       },
-      "last_exit_ts": 1798077600
+      "last_exit_ts": 1798419600
     },
     "XAUUSD:channel10": {
       "equity": 1012.1668623766818,
@@ -3141,9 +3158,9 @@
           "recalculated": true
         }
       ],
-      "last_reason": "Sem entrada: lacuna entre candles",
+      "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 472,
+        "no_setup": 478,
         "gap": 27,
         "cooldown": 37,
         "in_position": 351,
@@ -3827,11 +3844,11 @@
           "risk_fraction": 0.0025
         }
       ],
-      "last_reason": "Saída STOP: US$ -2.87 com custos estimados",
+      "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 401,
+        "no_setup": 406,
         "gap": 26,
-        "cooldown": 35,
+        "cooldown": 36,
         "in_position": 423,
         "entered": 37,
         "exited": 37,
