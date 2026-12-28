@@ -9152,10 +9152,22 @@
           "side": -1,
           "strategy": "pullback_master",
           "ts": 1798124400
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 12.29966999349509,
+          "close": 3622.308,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:momentum_x:1798412400",
+          "side": -1,
+          "strategy": "momentum_x",
+          "ts": 1798412400
         }
       ],
       "source": "GC=F",
-      "watermark": 1798135200
+      "watermark": 1798412400
     },
     "XTIUSD": {
       "signals": [

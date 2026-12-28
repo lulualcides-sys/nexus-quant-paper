@@ -6,7 +6,7 @@
   "watermarks": {
     "EURUSD": 1795690800,
     "USDJPY": 1795690800,
-    "XAUUSD": 1798135200,
+    "XAUUSD": 1798412400,
     "US500": 1795665600,
     "XTIUSD": 1795665600
   },
@@ -2452,10 +2452,10 @@
           "recalculated": true
         }
       ],
-      "last_reason": "Aguardando setup H1 com candle fechado",
+      "last_reason": "Sem entrada: lacuna entre candles",
       "diagnostics": {
         "no_setup": 436,
-        "gap": 25,
+        "gap": 26,
         "cooldown": 35,
         "in_position": 388,
         "entered": 36,
@@ -3141,10 +3141,10 @@
           "recalculated": true
         }
       ],
-      "last_reason": "Aguardando setup H1 com candle fechado",
+      "last_reason": "Sem entrada: lacuna entre candles",
       "diagnostics": {
         "no_setup": 472,
-        "gap": 26,
+        "gap": 27,
         "cooldown": 37,
         "in_position": 351,
         "entered": 37,
@@ -3154,18 +3154,8 @@
       "last_exit_ts": 1798113600
     },
     "XAUUSD:rsi50": {
-      "equity": 996.5745238972423,
-      "position": {
-        "side": 1,
-        "entry": 3643.565,
-        "start": 1798120800,
-        "qty": 0.1492131295966363,
-        "stop": 3626.8678345663807,
-        "initial_r": 16.697165433619258,
-        "best_close": 3643.565,
-        "stop_updates": 0,
-        "held_bars": 5
-      },
+      "equity": 993.7033921746305,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793602800,
@@ -3545,6 +3535,16 @@
           "cost_usd": 0.2468,
           "exit_type": "STOP",
           "recalculated": true
+        },
+        {
+          "entry_ts": 1798120800,
+          "exit_ts": 1798412400,
+          "side": 1,
+          "entry": 3643.565,
+          "exit": 3626.8678346,
+          "net_usd": -2.87113,
+          "cost_usd": 0.3797,
+          "exit_type": "STOP"
         }
       ],
       "entries": [
@@ -3827,17 +3827,17 @@
           "risk_fraction": 0.0025
         }
       ],
-      "last_reason": "Posição virtual aberta; stop acompanhado",
+      "last_reason": "Saída STOP: US$ -2.87 com custos estimados",
       "diagnostics": {
         "no_setup": 401,
         "gap": 26,
         "cooldown": 35,
-        "in_position": 422,
+        "in_position": 423,
         "entered": 37,
-        "exited": 36,
+        "exited": 37,
         "invalid": 0
       },
-      "last_exit_ts": 1798056000
+      "last_exit_ts": 1798412400
     },
     "US500:ema20_retest": {
       "equity": 1005.425340617485,
@@ -5709,7 +5709,6 @@
   "unavailable": [
     "EURUSD",
     "USDJPY",
-    "XAUUSD",
     "US500",
     "XTIUSD"
   ],
