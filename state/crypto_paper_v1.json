@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798513200,
-    "ETHUSDT": 1798513200
+    "BTCUSDT": 1798545600,
+    "ETHUSDT": 1798545600
   },
   "books": {
     "BTCUSDT:ema_pullback": {
@@ -190,20 +190,11 @@
         }
       ],
       "entries": 6,
-      "last_reason": "Sem toque/retorno à EMA20"
+      "last_reason": "Fechamento H1 abaixo da EMA50"
     },
     "ETHUSDT:channel20": {
-      "equity": 988.0860722185057,
-      "position": {
-        "entry": 1575.477345,
-        "start": 1798502400,
-        "qty": 0.23406920662588654,
-        "stop": 1554.3706371493222,
-        "initial_r": 21.10670785067782,
-        "best_close": 1583.15,
-        "held": 4,
-        "slip_cost": 0.18429321949084912
-      },
+      "equity": 982.2313075876027,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1797631200,
@@ -254,10 +245,20 @@
           "cost_usdt": 1.1301,
           "net_usd": -5.9105,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798502400,
+          "exit_ts": 1798527600,
+          "entry": 1575.477345,
+          "exit": 1553.593452,
+          "qty": 0.23406921,
+          "cost_usdt": 1.0986,
+          "net_usd": -5.8548,
+          "exit_type": "STOP"
         }
       ],
       "entries": 6,
-      "last_reason": "Entrada virtual COMPRA (sem ordem)"
+      "last_reason": "Fechamento H1 abaixo da EMA50"
     }
   },
   "unavailable": []
