@@ -2,12 +2,12 @@
   "schema": 1,
   "paper_only": true,
   "type": "leveraged-research",
-  "h4_watermark": 1798488000,
+  "h4_watermark": 1798516800,
   "books": {
     "lev_channel20": {
       "equity": 5603.001794354432,
       "peak_equity": 5632.384201290506,
-      "today": "2026-12-28",
+      "today": "2026-12-29",
       "day_start_equity": 5603.001794354432,
       "frozen": false,
       "position": null,
@@ -116,7 +116,7 @@
     "lev_momentum100": {
       "equity": 5330.3382761226685,
       "peak_equity": 5330.3382761226685,
-      "today": "2026-12-28",
+      "today": "2026-12-29",
       "day_start_equity": 5330.3382761226685,
       "frozen": false,
       "position": {
@@ -130,7 +130,7 @@
         "green_protected": false,
         "peak_favorable": 12.827000000000226,
         "target": null,
-        "held_bars": 2,
+        "held_bars": 4,
         "borrowed": 5330.3382761226685,
         "notional_leverage": 2.0
       },
@@ -168,7 +168,7 @@
     "lev_channel55": {
       "equity": 5000.698141588738,
       "peak_equity": 5220.346772214637,
-      "today": "2026-12-28",
+      "today": "2026-12-29",
       "day_start_equity": 5000.698141588738,
       "frozen": false,
       "position": null,
@@ -292,8 +292,8 @@
     "lev_momentum40": {
       "equity": 5100.973141968134,
       "peak_equity": 5100.973141968134,
-      "today": "2026-12-28",
-      "day_start_equity": 5058.481662585089,
+      "today": "2026-12-29",
+      "day_start_equity": 5100.973141968134,
       "frozen": false,
       "position": {
         "side": -1,
@@ -306,7 +306,7 @@
         "green_protected": false,
         "peak_favorable": 15.315000000000055,
         "target": null,
-        "held_bars": 3,
+        "held_bars": 5,
         "borrowed": 5100.973141968134,
         "notional_leverage": 2.0
       },
@@ -419,7 +419,7 @@
     "lev_trend_long": {
       "equity": 5000.0,
       "peak_equity": 5000.0,
-      "today": "2026-12-28",
+      "today": "2026-12-29",
       "day_start_equity": 5000.0,
       "frozen": false,
       "position": null,
