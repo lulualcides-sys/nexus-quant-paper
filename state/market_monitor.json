@@ -9253,17 +9253,65 @@
           "asset": "XAUUSD",
           "atr": 12.104003505896962,
           "close": 3614.615,
-          "directional_move_atr": null,
-          "eval": null,
-          "evaluated_at": null,
+          "directional_move_atr": 2.06543,
+          "eval": "favoravel",
+          "evaluated_at": 1798545600,
           "id": "XAUUSD:reversal_ai:1798524000",
           "side": -1,
           "strategy": "reversal_ai",
           "ts": 1798524000
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 14.271382481618273,
+          "close": 3594.205,
+          "directional_move_atr": 2.90091,
+          "eval": "favoravel",
+          "evaluated_at": 1798560000,
+          "id": "XAUUSD:pullback_master:1798538400",
+          "side": -1,
+          "strategy": "pullback_master",
+          "ts": 1798538400
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 13.594742420888874,
+          "close": 3574.595,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:trend_hunter:1798552800",
+          "side": -1,
+          "strategy": "trend_hunter",
+          "ts": 1798552800
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 13.594742420888874,
+          "close": 3574.595,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:breakout_pro:1798552800",
+          "side": -1,
+          "strategy": "breakout_pro",
+          "ts": 1798552800
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 13.594742420888874,
+          "close": 3574.595,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:momentum_x:1798552800",
+          "side": -1,
+          "strategy": "momentum_x",
+          "ts": 1798552800
         }
       ],
       "source": "GC=F",
-      "watermark": 1798534800
+      "watermark": 1798560000
     },
     "XTIUSD": {
       "signals": [
