@@ -5,18 +5,9 @@
   "market": "XAUUSD",
   "strategy": "momentum60_lab",
   "source": "Yahoo GC=F proxy, no FBS fills",
-  "h4_watermark": 1798545600,
-  "equity": 5129.31136269231,
-  "position": {
-    "side": -1,
-    "entry": 3648.975,
-    "start": 1797595200,
-    "qty": 0.638290818103645,
-    "stop": 3709.2450745946585,
-    "target": 3543.5023694593474,
-    "held_bars": 38,
-    "recalculated": true
-  },
+  "h4_watermark": 1798560000,
+  "equity": 5195.026762035126,
+  "position": null,
   "entries": [
     {
       "entry_ts": 1794484800,
@@ -60,6 +51,16 @@
       "exit": 3655.8611695708787,
       "net_usd": 65.17266,
       "cost_usd": 1.29416,
+      "exit_type": "TARGET"
+    },
+    {
+      "entry_ts": 1797595200,
+      "exit_ts": 1798560000,
+      "side": -1,
+      "entry": 3648.975,
+      "exit": 3543.5023694593474,
+      "net_usd": 65.7154,
+      "cost_usd": 1.60681,
       "exit_type": "TARGET"
     }
   ]

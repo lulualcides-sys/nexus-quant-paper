@@ -1,22 +1,12 @@
 {
   "schema": 1,
   "market": "XAUUSD",
-  "h4_watermark": 1798545600,
+  "h4_watermark": 1798560000,
   "paper_only": true,
   "books": {
     "rsi_trend": {
-      "equity": 4972.343229030636,
-      "position": {
-        "side": -1,
-        "entry": 3735.365,
-        "start": 1796918400,
-        "i": 856,
-        "held_bars": 74,
-        "qty": 0.3316016386523253,
-        "stop": 3847.826972049631,
-        "target": 3538.556548913145,
-        "recalculated": true
-      },
+      "equity": 5036.761018404896,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793260800,
@@ -79,6 +69,16 @@
           "cost_usd": 1.01324,
           "exit_type": "STOP",
           "recalculated": true
+        },
+        {
+          "entry_ts": 1796918400,
+          "exit_ts": 1798560000,
+          "side": -1,
+          "entry": 3735.365,
+          "exit": 3538.556549,
+          "net_usd": 64.41779,
+          "cost_usd": 0.84422,
+          "exit_type": "TARGET"
         }
       ]
     },
@@ -89,7 +89,7 @@
         "entry": 3698.965,
         "start": 1796932800,
         "i": 857,
-        "held_bars": 73,
+        "held_bars": 74,
         "qty": 0.3335064303857562,
         "stop": 3812.5333757763474,
         "target": 3500.2203423913925,
@@ -139,17 +139,8 @@
       ]
     },
     "pullback20": {
-      "equity": 5115.333001672936,
-      "position": {
-        "side": -1,
-        "entry": 3622.346,
-        "start": 1798416000,
-        "i": 920,
-        "held_bars": 10,
-        "qty": 0.823568370355522,
-        "stop": 3668.9298646717157,
-        "target": 3540.824236824498
-      },
+      "equity": 5180.406971166411,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793246400,
@@ -203,6 +194,16 @@
           "cost_usd": 0.94167,
           "exit_type": "TARGET",
           "recalculated": true
+        },
+        {
+          "entry_ts": 1798416000,
+          "exit_ts": 1798560000,
+          "side": -1,
+          "entry": 3622.346,
+          "exit": 3540.824237,
+          "net_usd": 65.07397,
+          "cost_usd": 2.06478,
+          "exit_type": "TARGET"
         }
       ]
     },
@@ -213,7 +214,7 @@
         "entry": 3596.025,
         "start": 1798473600,
         "i": 924,
-        "held_bars": 6,
+        "held_bars": 7,
         "qty": 0.762213567835723,
         "stop": 3646.491838180521,
         "target": 3507.7080331840884
@@ -243,7 +244,16 @@
     },
     "channel55": {
       "equity": 4971.627835230165,
-      "position": null,
+      "position": {
+        "side": -1,
+        "entry": 3563.215,
+        "start": 1798560000,
+        "i": 930,
+        "held_bars": 1,
+        "qty": 0.693085896827009,
+        "stop": 3617.0138277281785,
+        "target": 3469.067051475688
+      },
       "closed": [
         {
           "entry_ts": 1793347200,
