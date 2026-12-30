@@ -2,9 +2,23 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1798585200,
+  "watermark_m15": 1798609500,
   "equity": 979.5913122635668,
-  "position": null,
+  "position": {
+    "side": 1,
+    "entry": 1.441230058670044,
+    "entry_ts": 1798586100,
+    "entry_rule": "bb20_m15_sma20_touch_h1_ema50_trend_v3",
+    "qty_usd": 979.5913122635668,
+    "stop": 1.4401836176009069,
+    "initial_r": 0.0019563655762781865,
+    "best_close": 1.442139983177185,
+    "stop_policy": "close_trailing_no_tp_v1",
+    "stop_updates": 4,
+    "green_protected": false,
+    "target": null,
+    "confirm_h1": 1798581600
+  },
   "closed": [
     {
       "entry_ts": 1793070900,
@@ -823,6 +837,6 @@
       "final_stop": 1.4365366854668777
     }
   ],
-  "last_entry_h1": 1798502400,
-  "last_reason": "H1 sem tendência EMA50/EMA200 alinhada"
+  "last_entry_h1": 1798581600,
+  "last_reason": "Stop móvel subiu"
 }

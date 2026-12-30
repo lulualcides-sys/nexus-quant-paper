@@ -5,7 +5,7 @@
   "market": "XAUUSD",
   "strategy": "momentum60_lab",
   "source": "Yahoo GC=F proxy, no FBS fills",
-  "h4_watermark": 1798560000,
+  "h4_watermark": 1798574400,
   "equity": 5195.026762035126,
   "position": null,
   "entries": [
