@@ -6,7 +6,7 @@
   "watermarks": {
     "EURUSD": 1795690800,
     "USDJPY": 1795690800,
-    "XAUUSD": 1798632000,
+    "XAUUSD": 1798639200,
     "US500": 1795665600,
     "XTIUSD": 1795665600
   },
@@ -1792,18 +1792,8 @@
       "last_exit_ts": 1795622400
     },
     "XAUUSD:ema20_retest": {
-      "equity": 986.1849314817767,
-      "position": {
-        "side": -1,
-        "entry": 3553.075,
-        "start": 1798621200,
-        "qty": 0.13741255432579094,
-        "stop": 3544.8617600410707,
-        "initial_r": 17.94204569445006,
-        "best_close": 3527.465,
-        "stop_updates": 2,
-        "held_bars": 4
-      },
+      "equity": 986.9721627965998,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793725200,
@@ -2205,6 +2195,16 @@
           "net_usd": 3.95441,
           "cost_usd": 0.28712,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798621200,
+          "exit_ts": 1798639200,
+          "side": -1,
+          "entry": 3553.075,
+          "exit": 3544.86176,
+          "net_usd": 0.78723,
+          "cost_usd": 0.34137,
+          "exit_type": "STOP"
         }
       ],
       "entries": [
@@ -2503,20 +2503,20 @@
           "risk_fraction": 0.0025
         }
       ],
-      "last_reason": "Posição virtual aberta; stop acompanhado",
+      "last_reason": "Saída STOP: US$ +0.79 com custos estimados",
       "diagnostics": {
         "no_setup": 469,
         "gap": 27,
         "cooldown": 37,
-        "in_position": 411,
+        "in_position": 413,
         "entered": 39,
-        "exited": 38,
+        "exited": 39,
         "invalid": 0
       },
-      "last_exit_ts": 1798606800
+      "last_exit_ts": 1798639200
     },
     "XAUUSD:channel10": {
-      "equity": 1016.2417901088978,
+      "equity": 1013.3396933361429,
       "position": null,
       "closed": [
         {
@@ -2918,6 +2918,16 @@
           "net_usd": 4.07493,
           "cost_usd": 0.29587,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798635600,
+          "exit_ts": 1798639200,
+          "side": -1,
+          "entry": 3527.465,
+          "exit": 3544.86176,
+          "net_usd": -2.9021,
+          "cost_usd": 0.36149,
+          "exit_type": "STOP"
         }
       ],
       "entries": [
@@ -3207,33 +3217,30 @@
           "entry": 3594.205,
           "reason": "channel10",
           "risk_fraction": 0.0025
+        },
+        {
+          "entry_ts": 1798635600,
+          "side": -1,
+          "entry": 3527.465,
+          "reason": "channel10",
+          "risk_fraction": 0.0025
         }
       ],
-      "last_reason": "Aguardando setup H1 com candle fechado",
+      "last_reason": "Saída STOP: US$ -2.90 com custos estimados",
       "diagnostics": {
         "no_setup": 511,
         "gap": 28,
         "cooldown": 38,
-        "in_position": 369,
-        "entered": 38,
-        "exited": 38,
+        "in_position": 371,
+        "entered": 39,
+        "exited": 39,
         "invalid": 0
       },
-      "last_exit_ts": 1798606800
+      "last_exit_ts": 1798639200
     },
     "XAUUSD:rsi50": {
-      "equity": 997.7039869983549,
-      "position": {
-        "side": -1,
-        "entry": 3553.075,
-        "start": 1798621200,
-        "qty": 0.139017590857403,
-        "stop": 3544.8617600410707,
-        "initial_r": 17.94204569445006,
-        "best_close": 3527.465,
-        "stop_updates": 2,
-        "held_bars": 4
-      },
+      "equity": 998.5004135066254,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793602800,
@@ -3633,6 +3640,16 @@
           "net_usd": 4.00059,
           "cost_usd": 0.29047,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798621200,
+          "exit_ts": 1798639200,
+          "side": -1,
+          "entry": 3553.075,
+          "exit": 3544.86176,
+          "net_usd": 0.79643,
+          "cost_usd": 0.34536,
+          "exit_type": "STOP"
         }
       ],
       "entries": [
@@ -3929,17 +3946,17 @@
           "risk_fraction": 0.0025
         }
       ],
-      "last_reason": "Posição virtual aberta; stop acompanhado",
+      "last_reason": "Saída STOP: US$ +0.80 com custos estimados",
       "diagnostics": {
         "no_setup": 435,
         "gap": 27,
         "cooldown": 37,
-        "in_position": 445,
+        "in_position": 447,
         "entered": 39,
-        "exited": 38,
+        "exited": 39,
         "invalid": 0
       },
-      "last_exit_ts": 1798606800
+      "last_exit_ts": 1798639200
     },
     "US500:ema20_retest": {
       "equity": 1005.425340617485,
