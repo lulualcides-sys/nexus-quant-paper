@@ -4,21 +4,21 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798646400,
-    "ETHUSDT": 1798646400
+    "BTCUSDT": 1798668000,
+    "ETHUSDT": 1798668000
   },
   "books": {
     "BTCUSDT:ema_pullback": {
-      "equity": 992.3291322289168,
+      "equity": 989.2478039460123,
       "position": {
-        "entry": 48703.27947,
-        "start": 1798610400,
-        "qty": 0.007527526580450136,
-        "stop": 48044.14587437371,
-        "initial_r": 659.1335956262919,
-        "best_close": 49120.73,
-        "held": 11,
-        "slip_cost": 0.18321600737906102
+        "entry": 48896.205884999996,
+        "start": 1798668000,
+        "qty": 0.007748802793003294,
+        "stop": 48618.952670915074,
+        "initial_r": 638.3229967081134,
+        "best_close": 49646.72,
+        "held": 1,
+        "slip_cost": 0.18934885393749926
       },
       "closed": [
         {
@@ -80,23 +80,24 @@
           "cost_usdt": 2.0618,
           "net_usd": -0.7197,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798610400,
+          "exit_ts": 1798650000,
+          "entry": 48703.27947,
+          "exit": 48391.03238,
+          "qty": 0.00752753,
+          "cost_usdt": 1.0963,
+          "net_usd": -3.0813,
+          "exit_type": "TIME/TREND"
         }
       ],
-      "entries": 7,
+      "entries": 8,
       "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "BTCUSDT:channel20": {
-      "equity": 993.2466424738833,
-      "position": {
-        "entry": 49145.30037,
-        "start": 1798642800,
-        "qty": 0.008418237440903625,
-        "stop": 48555.36295765774,
-        "initial_r": 589.9374123422604,
-        "best_close": 49145.30037,
-        "held": 2,
-        "slip_cost": 0.20675502629643974
-      },
+      "equity": 987.2537709675718,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1798092000,
@@ -137,14 +138,33 @@
           "cost_usdt": 1.2716,
           "net_usd": -2.4345,
           "exit_type": "TIME/TREND"
+        },
+        {
+          "entry_ts": 1798642800,
+          "exit_ts": 1798650000,
+          "entry": 49145.30037,
+          "exit": 48531.085276,
+          "qty": 0.00841824,
+          "cost_usdt": 1.2334,
+          "net_usd": -5.9929,
+          "exit_type": "STOP"
         }
       ],
       "entries": 5,
-      "last_reason": "Entrada virtual COMPRA (sem ordem)"
+      "last_reason": "Sem rompimento do canal de 20 candles"
     },
     "ETHUSDT:ema_pullback": {
       "equity": 992.4297266945306,
-      "position": null,
+      "position": {
+        "entry": 1569.80451,
+        "start": 1798668000,
+        "qty": 0.21198340210885297,
+        "stop": 1546.396315848438,
+        "initial_r": 23.40819415156193,
+        "best_close": 1580.25,
+        "held": 1,
+        "slip_cost": 0.16630309878840666
+      },
       "closed": [
         {
           "entry_ts": 1797714000,
@@ -207,21 +227,12 @@
           "exit_type": "STOP"
         }
       ],
-      "entries": 6,
-      "last_reason": "Sem toque/retorno à EMA20"
+      "entries": 7,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "ETHUSDT:channel20": {
-      "equity": 982.2313075876027,
-      "position": {
-        "entry": 1576.06764,
-        "start": 1798610400,
-        "qty": 0.2197222159559416,
-        "stop": 1553.7159787600515,
-        "initial_r": 22.3516612399485,
-        "best_close": 1586.04,
-        "held": 11,
-        "slip_cost": 0.1730620061755401
-      },
+      "equity": 977.4830042749909,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1797631200,
@@ -282,10 +293,20 @@
           "cost_usdt": 1.0986,
           "net_usd": -5.8548,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798610400,
+          "exit_ts": 1798650000,
+          "entry": 1576.06764,
+          "exit": 1557.590815,
+          "qty": 0.21972222,
+          "cost_usdt": 1.0328,
+          "net_usd": -4.7483,
+          "exit_type": "TIME/TREND"
         }
       ],
       "entries": 7,
-      "last_reason": "Entrada virtual COMPRA (sem ordem)"
+      "last_reason": "Sem rompimento do canal de 20 candles"
     }
   },
   "unavailable": []
