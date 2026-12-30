@@ -6,7 +6,7 @@
   "watermarks": {
     "EURUSD": 1795690800,
     "USDJPY": 1795690800,
-    "XAUUSD": 1798592400,
+    "XAUUSD": 1798632000,
     "US500": 1795665600,
     "XTIUSD": 1795665600
   },
@@ -1792,17 +1792,17 @@
       "last_exit_ts": 1795622400
     },
     "XAUUSD:ema20_retest": {
-      "equity": 982.230525782757,
+      "equity": 986.1849314817767,
       "position": {
         "side": -1,
-        "entry": 3594.205,
-        "start": 1798542000,
-        "qty": 0.11470864006434822,
-        "stop": 3557.2285209707325,
-        "initial_r": 21.40707372242741,
-        "best_close": 3540.777,
-        "stop_updates": 8,
-        "held_bars": 14
+        "entry": 3553.075,
+        "start": 1798621200,
+        "qty": 0.13741255432579094,
+        "stop": 3544.8617600410707,
+        "initial_r": 17.94204569445006,
+        "best_close": 3527.465,
+        "stop_updates": 2,
+        "held_bars": 4
       },
       "closed": [
         {
@@ -2195,6 +2195,16 @@
           "net_usd": -2.77667,
           "cost_usd": 0.31415,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798542000,
+          "exit_ts": 1798606800,
+          "side": -1,
+          "entry": 3594.205,
+          "exit": 3557.228521,
+          "net_usd": 3.95441,
+          "cost_usd": 0.28712,
+          "exit_type": "STOP"
         }
       ],
       "entries": [
@@ -2484,33 +2494,30 @@
           "entry": 3594.205,
           "reason": "ema20_retest",
           "risk_fraction": 0.0025
+        },
+        {
+          "entry_ts": 1798621200,
+          "side": -1,
+          "entry": 3553.075,
+          "reason": "ema20_retest",
+          "risk_fraction": 0.0025
         }
       ],
       "last_reason": "Posição virtual aberta; stop acompanhado",
       "diagnostics": {
-        "no_setup": 467,
+        "no_setup": 469,
         "gap": 27,
-        "cooldown": 36,
-        "in_position": 403,
-        "entered": 38,
-        "exited": 37,
+        "cooldown": 37,
+        "in_position": 411,
+        "entered": 39,
+        "exited": 38,
         "invalid": 0
       },
-      "last_exit_ts": 1798419600
+      "last_exit_ts": 1798606800
     },
     "XAUUSD:channel10": {
-      "equity": 1012.1668623766818,
-      "position": {
-        "side": -1,
-        "entry": 3594.205,
-        "start": 1798542000,
-        "qty": 0.11820472002629108,
-        "stop": 3557.2285209707325,
-        "initial_r": 21.40707372242741,
-        "best_close": 3540.777,
-        "stop_updates": 8,
-        "held_bars": 14
-      },
+      "equity": 1016.2417901088978,
+      "position": null,
       "closed": [
         {
           "entry_ts": 1793365200,
@@ -2901,6 +2908,16 @@
           "net_usd": 0.2957,
           "cost_usd": 0.32261,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798542000,
+          "exit_ts": 1798606800,
+          "side": -1,
+          "entry": 3594.205,
+          "exit": 3557.228521,
+          "net_usd": 4.07493,
+          "cost_usd": 0.29587,
+          "exit_type": "STOP"
         }
       ],
       "entries": [
@@ -3192,30 +3209,30 @@
           "risk_fraction": 0.0025
         }
       ],
-      "last_reason": "Posição virtual aberta; stop acompanhado",
+      "last_reason": "Aguardando setup H1 com candle fechado",
       "diagnostics": {
-        "no_setup": 505,
+        "no_setup": 511,
         "gap": 28,
-        "cooldown": 37,
-        "in_position": 365,
+        "cooldown": 38,
+        "in_position": 369,
         "entered": 38,
-        "exited": 37,
+        "exited": 38,
         "invalid": 0
       },
-      "last_exit_ts": 1798113600
+      "last_exit_ts": 1798606800
     },
     "XAUUSD:rsi50": {
-      "equity": 993.7033921746305,
+      "equity": 997.7039869983549,
       "position": {
         "side": -1,
-        "entry": 3594.205,
-        "start": 1798542000,
-        "qty": 0.11604848531137207,
-        "stop": 3557.2285209707325,
-        "initial_r": 21.40707372242741,
-        "best_close": 3540.777,
-        "stop_updates": 8,
-        "held_bars": 14
+        "entry": 3553.075,
+        "start": 1798621200,
+        "qty": 0.139017590857403,
+        "stop": 3544.8617600410707,
+        "initial_r": 17.94204569445006,
+        "best_close": 3527.465,
+        "stop_updates": 2,
+        "held_bars": 4
       },
       "closed": [
         {
@@ -3606,6 +3623,16 @@
           "net_usd": -2.87113,
           "cost_usd": 0.3797,
           "exit_type": "STOP"
+        },
+        {
+          "entry_ts": 1798542000,
+          "exit_ts": 1798606800,
+          "side": -1,
+          "entry": 3594.205,
+          "exit": 3557.228521,
+          "net_usd": 4.00059,
+          "cost_usd": 0.29047,
+          "exit_type": "STOP"
         }
       ],
       "entries": [
@@ -3893,19 +3920,26 @@
           "entry": 3594.205,
           "reason": "rsi50",
           "risk_fraction": 0.0025
+        },
+        {
+          "entry_ts": 1798621200,
+          "side": -1,
+          "entry": 3553.075,
+          "reason": "rsi50",
+          "risk_fraction": 0.0025
         }
       ],
       "last_reason": "Posição virtual aberta; stop acompanhado",
       "diagnostics": {
-        "no_setup": 433,
+        "no_setup": 435,
         "gap": 27,
-        "cooldown": 36,
-        "in_position": 437,
-        "entered": 38,
-        "exited": 37,
+        "cooldown": 37,
+        "in_position": 445,
+        "entered": 39,
+        "exited": 38,
         "invalid": 0
       },
-      "last_exit_ts": 1798412400
+      "last_exit_ts": 1798606800
     },
     "US500:ema20_retest": {
       "equity": 1005.425340617485,

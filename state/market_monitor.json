@@ -9313,17 +9313,65 @@
           "asset": "XAUUSD",
           "atr": 13.040969019418498,
           "close": 3551.085,
-          "directional_move_atr": null,
-          "eval": null,
-          "evaluated_at": null,
+          "directional_move_atr": 0.88874,
+          "eval": "favoravel",
+          "evaluated_at": 1798614000,
           "id": "XAUUSD:reversal_ai:1798592400",
           "side": 1,
           "strategy": "reversal_ai",
           "ts": 1798592400
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 11.46003514957693,
+          "close": 3562.675,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:pullback_master:1798614000",
+          "side": -1,
+          "strategy": "pullback_master",
+          "ts": 1798614000
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 11.96136379630004,
+          "close": 3552.945,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:momentum_x:1798617600",
+          "side": -1,
+          "strategy": "momentum_x",
+          "ts": 1798617600
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 11.597840027380252,
+          "close": 3527.465,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:trend_hunter:1798632000",
+          "side": -1,
+          "strategy": "trend_hunter",
+          "ts": 1798632000
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 11.597840027380252,
+          "close": 3527.465,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:breakout_pro:1798632000",
+          "side": -1,
+          "strategy": "breakout_pro",
+          "ts": 1798632000
         }
       ],
       "source": "GC=F",
-      "watermark": 1798592400
+      "watermark": 1798632000
     },
     "XTIUSD": {
       "signals": [

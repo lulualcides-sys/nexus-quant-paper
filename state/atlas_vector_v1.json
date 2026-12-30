@@ -8,10 +8,19 @@
   "validated": false,
   "signal_model": "independent_sweep_wick_relative_volume_v1",
   "source": "Yahoo GC=F proxy, not FBS or B3 broker executions",
-  "h4_watermark": 1798574400,
+  "h4_watermark": 1798617600,
   "equity": 4959.925464775051,
   "pending": null,
-  "position": null,
+  "position": {
+    "side": 1,
+    "entry": 3543.4350000000004,
+    "entry_ts": 1798617600,
+    "signal_ts": 1798588800,
+    "stop": 3504.585,
+    "target": 3582.2850000000003,
+    "qty": 0.9575145684893832,
+    "held_bars": 0
+  },
   "entries": [
     {
       "entry_ts": 1797912000,
@@ -21,6 +30,14 @@
       "risk_fraction": 0.0075,
       "virtual_only": true,
       "recalculated": true
+    },
+    {
+      "entry_ts": 1798617600,
+      "signal_ts": 1798588800,
+      "side": 1,
+      "entry": 3543.4350000000004,
+      "risk_fraction": 0.0075,
+      "virtual_only": true
     }
   ],
   "closed": [
@@ -47,5 +64,5 @@
       "reason": "EXPIRED"
     }
   ],
-  "last_reason": "no_confirmed_signal"
+  "last_reason": "position_open"
 }
