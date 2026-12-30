@@ -4,13 +4,22 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798596000,
-    "ETHUSDT": 1798596000
+    "BTCUSDT": 1798617600,
+    "ETHUSDT": 1798617600
   },
   "books": {
     "BTCUSDT:ema_pullback": {
       "equity": 992.3291322289168,
-      "position": null,
+      "position": {
+        "entry": 48703.27947,
+        "start": 1798610400,
+        "qty": 0.007527526580450136,
+        "stop": 48044.14587437371,
+        "initial_r": 659.1335956262919,
+        "best_close": 48834.0,
+        "held": 3,
+        "slip_cost": 0.18321600737906102
+      },
       "closed": [
         {
           "entry_ts": 1797775200,
@@ -73,8 +82,8 @@
           "exit_type": "STOP"
         }
       ],
-      "entries": 6,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "entries": 7,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "BTCUSDT:channel20": {
       "equity": 993.2466424738833,
@@ -122,7 +131,7 @@
         }
       ],
       "entries": 4,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "last_reason": "Sem rompimento do canal de 20 candles"
     },
     "ETHUSDT:ema_pullback": {
       "equity": 992.4297266945306,
@@ -190,11 +199,20 @@
         }
       ],
       "entries": 6,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "last_reason": "Sem toque/retorno à EMA20"
     },
     "ETHUSDT:channel20": {
       "equity": 982.2313075876027,
-      "position": null,
+      "position": {
+        "entry": 1576.06764,
+        "start": 1798610400,
+        "qty": 0.2197222159559416,
+        "stop": 1553.7159787600515,
+        "initial_r": 22.3516612399485,
+        "best_close": 1579.15,
+        "held": 3,
+        "slip_cost": 0.1730620061755401
+      },
       "closed": [
         {
           "entry_ts": 1797631200,
@@ -257,8 +275,8 @@
           "exit_type": "STOP"
         }
       ],
-      "entries": 6,
-      "last_reason": "Fechamento H1 abaixo da EMA50"
+      "entries": 7,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     }
   },
   "unavailable": []
