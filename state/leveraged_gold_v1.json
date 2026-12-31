@@ -2,10 +2,10 @@
   "schema": 1,
   "paper_only": true,
   "type": "leveraged-research",
-  "h4_watermark": 1798646400,
+  "h4_watermark": 1798675200,
   "books": {
     "lev_channel20": {
-      "equity": 5603.001794354432,
+      "equity": 5503.004855031448,
       "peak_equity": 5632.384201290506,
       "today": "2026-12-30",
       "day_start_equity": 5603.001794354432,
@@ -110,6 +110,20 @@
           "exit_type": "STOP",
           "stop_policy": "green_runner",
           "recalculated": true
+        },
+        {
+          "entry_ts": 1798660800,
+          "exit_ts": 1798675200,
+          "side": -1,
+          "entry": 3520.855,
+          "exit": 3547.261413,
+          "net_usd": -99.99694,
+          "gross_usd": -84.04503,
+          "transaction_cost": 15.74724,
+          "funding_cost": 0.20468,
+          "notional_leverage": 2.0,
+          "exit_type": "STOP",
+          "stop_policy": "green_runner"
         }
       ]
     },
@@ -180,7 +194,7 @@
       ]
     },
     "lev_channel55": {
-      "equity": 5002.026784384932,
+      "equity": 4912.755463902033,
       "peak_equity": 5220.346772214637,
       "today": "2026-12-30",
       "day_start_equity": 5000.698141588738,
@@ -311,6 +325,20 @@
           "gross_usd": 15.86751,
           "transaction_cost": 13.99085,
           "funding_cost": 0.54802,
+          "notional_leverage": 2.0,
+          "exit_type": "STOP",
+          "stop_policy": "green_runner"
+        },
+        {
+          "entry_ts": 1798660800,
+          "exit_ts": 1798675200,
+          "side": -1,
+          "entry": 3520.855,
+          "exit": 3547.261413,
+          "net_usd": -89.27132,
+          "gross_usd": -75.0304,
+          "transaction_cost": 14.0582,
+          "funding_cost": 0.18272,
           "notional_leverage": 2.0,
           "exit_type": "STOP",
           "stop_policy": "green_runner"
