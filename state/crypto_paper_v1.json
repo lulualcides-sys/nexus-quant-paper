@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798678800,
-    "ETHUSDT": 1798678800
+    "BTCUSDT": 1798682400,
+    "ETHUSDT": 1798682400
   },
   "books": {
     "BTCUSDT:ema_pullback": {
@@ -17,7 +17,7 @@
         "stop": 49824.82960615399,
         "initial_r": 638.3229967081134,
         "best_close": 51037.86,
-        "held": 4,
+        "held": 5,
         "slip_cost": 0.18934885393749926
       },
       "closed": [
@@ -104,7 +104,7 @@
         "stop": 49824.82960615399,
         "initial_r": 795.648856813692,
         "best_close": 51037.86,
-        "held": 3,
+        "held": 4,
         "slip_cost": 0.15400610180113053
       },
       "closed": [
@@ -168,10 +168,10 @@
         "entry": 1569.80451,
         "start": 1798668000,
         "qty": 0.21198340210885297,
-        "stop": 1597.013689335236,
+        "stop": 1606.3805307572045,
         "initial_r": 23.40819415156193,
-        "best_close": 1641.48,
-        "held": 4,
+        "best_close": 1649.23,
+        "held": 5,
         "slip_cost": 0.16630309878840666
       },
       "closed": [
