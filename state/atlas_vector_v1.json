@@ -8,19 +8,10 @@
   "validated": false,
   "signal_model": "independent_sweep_wick_relative_volume_v1",
   "source": "Yahoo GC=F proxy, not FBS or B3 broker executions",
-  "h4_watermark": 1798689600,
-  "equity": 4959.925464775051,
+  "h4_watermark": 1798718400,
+  "equity": 4994.7368625120225,
   "pending": null,
-  "position": {
-    "side": 1,
-    "entry": 3543.4350000000004,
-    "entry_ts": 1798617600,
-    "signal_ts": 1798588800,
-    "stop": 3504.585,
-    "target": 3582.2850000000003,
-    "qty": 0.9575145684893832,
-    "held_bars": 5
-  },
+  "position": null,
   "entries": [
     {
       "entry_ts": 1797912000,
@@ -55,6 +46,20 @@
       "exit_type": "STOP",
       "same_bar_order_uncertain": false,
       "recalculated": true
+    },
+    {
+      "entry_ts": 1798617600,
+      "exit_ts": 1798718400,
+      "side": 1,
+      "entry": 3543.4350000000004,
+      "exit": 3582.2850000000003,
+      "qty": 0.9575145684893832,
+      "stop": 3504.585,
+      "target": 3582.2850000000003,
+      "net_usd": 34.8114,
+      "cost_usd": 2.38804,
+      "exit_type": "TARGET",
+      "same_bar_order_uncertain": false
     }
   ],
   "cancelled": [
@@ -64,5 +69,5 @@
       "reason": "EXPIRED"
     }
   ],
-  "last_reason": "position_open"
+  "last_reason": "TARGET"
 }

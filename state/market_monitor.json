@@ -9469,9 +9469,9 @@
           "asset": "XAUUSD",
           "atr": 17.25974612406418,
           "close": 3568.265,
-          "directional_move_atr": null,
-          "eval": null,
-          "evaluated_at": null,
+          "directional_move_atr": 0.61415,
+          "eval": "favoravel",
+          "evaluated_at": 1798714800,
           "id": "XAUUSD:reversal_ai:1798693200",
           "side": -1,
           "strategy": "reversal_ai",
@@ -9481,9 +9481,9 @@
           "asset": "XAUUSD",
           "atr": 15.925587088741555,
           "close": 3564.345,
-          "directional_move_atr": null,
-          "eval": null,
-          "evaluated_at": null,
+          "directional_move_atr": -0.25054,
+          "eval": "neutro",
+          "evaluated_at": 1798722000,
           "id": "XAUUSD:reversal_ai:1798700400",
           "side": -1,
           "strategy": "reversal_ai",
@@ -9500,10 +9500,34 @@
           "side": -1,
           "strategy": "pullback_master",
           "ts": 1798711200
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 15.471491208798653,
+          "close": 3568.335,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:momentum_x:1798722000",
+          "side": 1,
+          "strategy": "momentum_x",
+          "ts": 1798722000
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 16.62329238095879,
+          "close": 3580.337,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:breakout_pro:1798725600",
+          "side": 1,
+          "strategy": "breakout_pro",
+          "ts": 1798725600
         }
       ],
       "source": "GC=F",
-      "watermark": 1798711200
+      "watermark": 1798729200
     },
     "XTIUSD": {
       "signals": [
