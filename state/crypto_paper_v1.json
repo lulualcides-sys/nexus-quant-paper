@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798682400,
-    "ETHUSDT": 1798682400
+    "BTCUSDT": 1798696800,
+    "ETHUSDT": 1798696800
   },
   "books": {
     "BTCUSDT:ema_pullback": {
@@ -14,10 +14,10 @@
         "entry": 48896.205884999996,
         "start": 1798668000,
         "qty": 0.007748802793003294,
-        "stop": 49824.82960615399,
+        "stop": 50359.98006101952,
         "initial_r": 638.3229967081134,
-        "best_close": 51037.86,
-        "held": 5,
+        "best_close": 51418.08,
+        "held": 9,
         "slip_cost": 0.18934885393749926
       },
       "closed": [
@@ -101,10 +101,10 @@
         "entry": 49671.543359999996,
         "start": 1798671600,
         "qty": 0.006204079616988288,
-        "stop": 49824.82960615399,
+        "stop": 50359.98006101952,
         "initial_r": 795.648856813692,
-        "best_close": 51037.86,
-        "held": 4,
+        "best_close": 51418.08,
+        "held": 8,
         "slip_cost": 0.15400610180113053
       },
       "closed": [
@@ -168,10 +168,10 @@
         "entry": 1569.80451,
         "start": 1798668000,
         "qty": 0.21198340210885297,
-        "stop": 1606.3805307572045,
+        "stop": 1620.1086650658076,
         "initial_r": 23.40819415156193,
-        "best_close": 1649.23,
-        "held": 5,
+        "best_close": 1654.5,
+        "held": 9,
         "slip_cost": 0.16630309878840666
       },
       "closed": [
@@ -315,7 +315,7 @@
         }
       ],
       "entries": 7,
-      "last_reason": "RSI >= 85; entrada bloqueada"
+      "last_reason": "Sem rompimento do canal de 20 candles"
     }
   },
   "unavailable": []
