@@ -4,8 +4,8 @@
   "spot_only": true,
   "source": "Binance SPOT USDT H1; indicative paper fills",
   "watermarks": {
-    "BTCUSDT": 1798668000,
-    "ETHUSDT": 1798668000
+    "BTCUSDT": 1798678800,
+    "ETHUSDT": 1798678800
   },
   "books": {
     "BTCUSDT:ema_pullback": {
@@ -14,10 +14,10 @@
         "entry": 48896.205884999996,
         "start": 1798668000,
         "qty": 0.007748802793003294,
-        "stop": 48618.952670915074,
+        "stop": 49824.82960615399,
         "initial_r": 638.3229967081134,
-        "best_close": 49646.72,
-        "held": 1,
+        "best_close": 51037.86,
+        "held": 4,
         "slip_cost": 0.18934885393749926
       },
       "closed": [
@@ -97,7 +97,16 @@
     },
     "BTCUSDT:channel20": {
       "equity": 987.2537709675718,
-      "position": null,
+      "position": {
+        "entry": 49671.543359999996,
+        "start": 1798671600,
+        "qty": 0.006204079616988288,
+        "stop": 49824.82960615399,
+        "initial_r": 795.648856813692,
+        "best_close": 51037.86,
+        "held": 3,
+        "slip_cost": 0.15400610180113053
+      },
       "closed": [
         {
           "entry_ts": 1798092000,
@@ -150,8 +159,8 @@
           "exit_type": "STOP"
         }
       ],
-      "entries": 5,
-      "last_reason": "Sem rompimento do canal de 20 candles"
+      "entries": 6,
+      "last_reason": "Entrada virtual COMPRA (sem ordem)"
     },
     "ETHUSDT:ema_pullback": {
       "equity": 992.4297266945306,
@@ -159,10 +168,10 @@
         "entry": 1569.80451,
         "start": 1798668000,
         "qty": 0.21198340210885297,
-        "stop": 1546.396315848438,
+        "stop": 1597.013689335236,
         "initial_r": 23.40819415156193,
-        "best_close": 1580.25,
-        "held": 1,
+        "best_close": 1641.48,
+        "held": 4,
         "slip_cost": 0.16630309878840666
       },
       "closed": [
@@ -306,7 +315,7 @@
         }
       ],
       "entries": 7,
-      "last_reason": "Sem rompimento do canal de 20 candles"
+      "last_reason": "RSI >= 85; entrada bloqueada"
     }
   },
   "unavailable": []
