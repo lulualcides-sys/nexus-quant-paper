@@ -9476,10 +9476,22 @@
           "side": -1,
           "strategy": "reversal_ai",
           "ts": 1798693200
+        },
+        {
+          "asset": "XAUUSD",
+          "atr": 15.925587088741555,
+          "close": 3564.345,
+          "directional_move_atr": null,
+          "eval": null,
+          "evaluated_at": null,
+          "id": "XAUUSD:reversal_ai:1798700400",
+          "side": -1,
+          "strategy": "reversal_ai",
+          "ts": 1798700400
         }
       ],
       "source": "GC=F",
-      "watermark": 1798693200
+      "watermark": 1798700400
     },
     "XTIUSD": {
       "signals": [

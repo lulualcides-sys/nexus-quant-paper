@@ -2,13 +2,13 @@
   "schema": 1,
   "paper_only": true,
   "type": "leveraged-research",
-  "h4_watermark": 1798675200,
+  "h4_watermark": 1798689600,
   "books": {
     "lev_channel20": {
       "equity": 5503.004855031448,
       "peak_equity": 5632.384201290506,
-      "today": "2026-12-30",
-      "day_start_equity": 5603.001794354432,
+      "today": "2026-12-31",
+      "day_start_equity": 5503.004855031448,
       "frozen": false,
       "position": null,
       "closed": [
@@ -130,8 +130,8 @@
     "lev_momentum100": {
       "equity": 5141.009725306998,
       "peak_equity": 5330.3382761226685,
-      "today": "2026-12-30",
-      "day_start_equity": 5234.623424041923,
+      "today": "2026-12-31",
+      "day_start_equity": 5141.009725306998,
       "frozen": false,
       "position": null,
       "closed": [
@@ -196,8 +196,8 @@
     "lev_channel55": {
       "equity": 4912.755463902033,
       "peak_equity": 5220.346772214637,
-      "today": "2026-12-30",
-      "day_start_equity": 5000.698141588738,
+      "today": "2026-12-31",
+      "day_start_equity": 4912.755463902033,
       "frozen": false,
       "position": null,
       "closed": [
@@ -348,7 +348,7 @@
     "lev_momentum40": {
       "equity": 5009.19057523097,
       "peak_equity": 5100.973141968134,
-      "today": "2026-12-30",
+      "today": "2026-12-31",
       "day_start_equity": 5009.19057523097,
       "frozen": false,
       "position": null,
@@ -475,7 +475,7 @@
     "lev_trend_long": {
       "equity": 5000.0,
       "peak_equity": 5000.0,
-      "today": "2026-12-30",
+      "today": "2026-12-31",
       "day_start_equity": 5000.0,
       "frozen": false,
       "position": null,
