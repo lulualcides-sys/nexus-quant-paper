@@ -2,7 +2,7 @@
   "schema": 1,
   "paper_only": true,
   "ticker": "CAD=X",
-  "watermark_m15": 1798819200,
+  "watermark_m15": 1798840800,
   "equity": 974.5035665264077,
   "position": {
     "side": 1,
