@@ -9493,9 +9493,9 @@
           "asset": "XAUUSD",
           "atr": 15.928057728582388,
           "close": 3550.675,
-          "directional_move_atr": null,
-          "eval": null,
-          "evaluated_at": null,
+          "directional_move_atr": -1.67001,
+          "eval": "contrario",
+          "evaluated_at": 1798732800,
           "id": "XAUUSD:pullback_master:1798711200",
           "side": -1,
           "strategy": "pullback_master",
@@ -9505,9 +9505,9 @@
           "asset": "XAUUSD",
           "atr": 15.471491208798653,
           "close": 3568.335,
-          "directional_move_atr": null,
-          "eval": null,
-          "evaluated_at": null,
+          "directional_move_atr": 0.49704,
+          "eval": "favoravel",
+          "evaluated_at": 1798743600,
           "id": "XAUUSD:momentum_x:1798722000",
           "side": 1,
           "strategy": "momentum_x",
@@ -9517,9 +9517,9 @@
           "asset": "XAUUSD",
           "atr": 16.62329238095879,
           "close": 3580.337,
-          "directional_move_atr": null,
-          "eval": null,
-          "evaluated_at": null,
+          "directional_move_atr": -0.55657,
+          "eval": "contrario",
+          "evaluated_at": 1798747200,
           "id": "XAUUSD:breakout_pro:1798725600",
           "side": 1,
           "strategy": "breakout_pro",
@@ -9527,7 +9527,7 @@
         }
       ],
       "source": "GC=F",
-      "watermark": 1798729200
+      "watermark": 1798750800
     },
     "XTIUSD": {
       "signals": [
